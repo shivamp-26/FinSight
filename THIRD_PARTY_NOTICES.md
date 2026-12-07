@@ -15,6 +15,7 @@ The figures below summarize the package terms declared by the installed distribu
 | MIT | FastAPI, Pydantic, SHAP, SQLAlchemy, LangGraph, LangGraph Checkpoint, LangGraph SDK, LangSmith, pytest, React, React DOM, Recharts, Vite, and Vite React Plugin |
 | BSD family | Uvicorn, Starlette, Pandas, NumPy, SciPy, scikit-learn, ReportLab, HTTPX, python-dotenv, and source-map-js |
 | Apache 2.0 | python-multipart |
+| ISC | Lucide React. Preserve its package license, including its attribution for inherited icon work. [Lucide license](https://lucide.dev/license) |
 | Matplotlib license agreement | Matplotlib, used by the evaluation and backend test environment |
 
 The source repository declares Python and npm dependencies through manifests. A normal Python installation retains the distribution license files under its site-packages metadata. Preserve those files when copying wheels, packaging an environment, or redistributing a container. A frontend build emits **frontend/dist/THIRD_PARTY_LICENSES.md** for the bundled client. Distribute that file with the built frontend. If you redistribute a full development environment, preserve the package-manager notices for development dependencies too.

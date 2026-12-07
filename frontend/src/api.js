@@ -24,7 +24,7 @@ async function authorizedFetch(path, options = {}) {
   const response = await fetch(`${API_BASE}${path}`, { ...options, headers });
   if (response.status === 401 && localStorage.getItem(TOKEN_KEY) === token) {
     localStorage.removeItem(TOKEN_KEY);
-    throw new Error("This browser workspace credential is no longer valid. Retry to open a new workspace.");
+    throw Object.assign(new Error("This browser workspace credential is no longer valid. Retry to open a new workspace."), { status: 401 });
   }
   return response;
 }
@@ -48,15 +48,27 @@ export async function getAnalytics(reportId, query, signal) {
 }
 
 export async function downloadReport(reportId) {
-  const response = await authorizedFetch(`/api/report/${encodeURIComponent(reportId)}/pdf`);
+  return downloadPdf(`/api/report/${encodeURIComponent(reportId)}/pdf`, `audit_report_${reportId.slice(0, 8)}.pdf`);
+}
+
+export async function downloadAssistantReport(reportId, version) {
+  return downloadPdf(`/api/report/${encodeURIComponent(reportId)}/assistant/pdf`, `assistant_audit_v${version}.pdf`);
+}
+
+async function downloadPdf(path, filename) {
+  const response = await authorizedFetch(path);
   if (!response.ok) await readJson(response);
   if (!response.headers.get("Content-Type")?.startsWith("application/pdf")) throw new Error("The audit service did not return a PDF.");
   const url = URL.createObjectURL(await response.blob());
   const link = document.createElement("a");
   link.href = url;
-  link.download = `audit_report_${reportId.slice(0, 8)}.pdf`;
+  link.download = filename;
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+export async function getAssistantProgress(reportId, signal) {
+  return readJson(await authorizedFetch(`/api/report/${encodeURIComponent(reportId)}/assistant/progress`, { signal }));
 }
 
 export async function requestAssistant(reportId, path = "", data) {
@@ -68,8 +80,8 @@ export async function requestAssistant(reportId, path = "", data) {
   return readJson(await authorizedFetch("/api/report/" + encodeURIComponent(reportId) + "/assistant" + path, options), responseShapes.assistant);
 }
 
-export async function getHistory(offset = 0) {
-  return readJson(await authorizedFetch(`/api/audits?offset=${offset}`), responseShapes.history);
+export async function getHistory(offset = 0, limit = 50) {
+  return readJson(await authorizedFetch(`/api/audits?offset=${offset}&limit=${limit}`), responseShapes.history);
 }
 
 export async function getAudit(id) {

@@ -13,6 +13,13 @@ test("server validation messages survive and malformed errors get a generic mess
   await assert.rejects(readJson(Response.json({ detail: [null] }, { status: 503 })), /503/);
 });
 
+test("audit restoration can distinguish a missing audit from a retryable service error", async () => {
+  for (const status of [404, 503]) {
+    await assert.rejects(readJson(Response.json({ detail: "Unavailable" }, { status })),
+      (error) => error.status === status && error.message === "Unavailable");
+  }
+});
+
 test("assistant accepts an empty draft and rejects references without evidence", async () => {
   assert.equal(await readJson(Response.json(null), responseShapes.assistant), null);
   const draft = {

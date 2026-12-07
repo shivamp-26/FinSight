@@ -38,9 +38,19 @@ Review date **8 December 2026**. Verification used Windows, Python 3.12, Node.js
 
 The review updated FastAPI, Starlette, the multipart parser, LangGraph and its affected dependencies, pytest, and the Vite toolchain. The browser ran against a production preview and a temporary SQLite database on loopback. Use the [test commands](README.md#tests) to rerun the repository suites.
 
+## Documentation and welcome dashboard follow-up
+
+The replacement 1,000-row demo CSV reproduced byte-for-byte. An isolated Python environment installed the runtime manifest and completed ingestion, verified SHAP, SQLite persistence, dotenv loading, and PDF export without Matplotlib or the development server extras. The benchmark JSON again matched the checked-in results.
+
+Chrome verified the welcome screen, empty and populated recent audit states, and desktop and 390-pixel layouts. The production build on isolated loopback ports passed navigation, byte-identical sample download, demo submission and recovery from an injected service error, persisted history selection, and independent CSV upload. The successful demo returned 1,000 analyzed rows and replaced the welcome screen with computed analytics. See the [welcome screenshot](docs/screenshots/welcome.png).
+
+## Assistant revision and provider verification
+
+The configured retired model returned HTTP 404 on a synthetic probe. The replacement `gemini-3.5-flash-lite` returned valid structured output. Chrome verified a live three-stage Gemini run and separately exercised the quota fallback from `gemini-4-neon`. The test sent anonymous labels derived from a synthetic ledger. Local generation, regeneration, evidence drill-down, feedback-driven revision, approval after confirmation, saved version history, refresh persistence, and approved PDF download were also exercised. Backend regressions cover provider response validation, timeout fallback, stage progress, evidence preservation, and denial of PDF export to another workspace.
+
 ## Remaining limitations
 
 - FinSight is a local, single-user demo. Workspace tokens do not provide individual login, recovery, expiration, or rate limiting. Keep it on loopback and protect the SQLite file with operating-system permissions.
-- Live Gemini credentials, PostgreSQL, Docker runtime, parallel-user load, and deployment on an external host were outside this run. The large-ledger result verifies one supported input, not application throughput.
+- PostgreSQL, Docker runtime, parallel-user load, and deployment on an external host were outside verification. The large-ledger result verifies one supported input, not application throughput.
 - Dependency scans check published advisories. They do not cover unpublished defects. Credential checks were a source-pattern scan, not a scan of repository history or external secrets stores.
 - Vite still reports a JavaScript chunk-size warning. Python dependencies emit deprecation warnings on Python 3.12. Neither warning prevented the tested workflows from completing.

@@ -43,7 +43,8 @@ class PersistentAuditTests(unittest.TestCase):
             delete_audit(audit_id, owner)
             self.assertEqual(audit_history(owner, 50, 0), [])
             with engine.connect() as conn:
-                for table in (db.datasets, db.transactions, db.scores, db.analytics, db.reports, db.insights, db.reviews):
+                for table in (db.datasets, db.transactions, db.scores, db.analytics, db.reports, db.insights,
+                              db.assistant_versions, db.reviews):
                     self.assertEqual(conn.scalar(select(func.count()).select_from(table)), 0)
 
     def test_failed_write_rolls_back_completed_snapshot(self):
@@ -84,11 +85,12 @@ class PersistentAuditTests(unittest.TestCase):
             audit_id = self.upload(owner)["report_id"]
             with engine.begin() as conn:
                 db.finding_reviews.drop(conn)
+                db.assistant_versions.drop(conn)
                 conn.execute(db.schema_revision.update().values(version=1))
             upgraded = db.open_database.__wrapped__(engine.url)
             try:
                 with upgraded.connect() as conn:
-                    self.assertEqual(conn.scalar(select(db.schema_revision.c.version)), 2)
+                    self.assertEqual(conn.scalar(select(db.schema_revision.c.version)), 3)
                 self.assertEqual(get_audit(audit_id, owner)["total_transactions"], 3)
                 review_finding(audit_id, 2, FindingReview(status="Reviewed"), owner)
             finally:

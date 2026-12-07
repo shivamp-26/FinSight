@@ -45,7 +45,7 @@ export default function FileUpload({ onFileSelected, disabled }) {
         }}
         disabled={disabled}
       />
-      <button type="button" className="primary" disabled={disabled} onClick={() => inputRef.current?.click()}>Choose CSV file</button>
+      <button type="button" className="primary" disabled={disabled} onClick={() => inputRef.current?.click()}>Upload Ledger</button>
       <p className="dropzone__subtitle">Or drop a CSV here</p>
       {error && <p className="error" role="alert">{error}</p>}
     </div>

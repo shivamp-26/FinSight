@@ -41,7 +41,8 @@ export const responseShapes = {
     && ["executive_summary", "financial_summary", "risk_findings", "limitations"].every((section) =>
       strings(value[section]) && value[section].every((id) => object(value.evidence[id])))
     && Array.isArray(value.recommendations) && value.recommendations.every((row) =>
-      typeof row?.action === "string" && object(value.evidence[row.evidence_id]))),
+      typeof row?.action === "string" && object(value.evidence[row.evidence_id]) &&
+      (row.evidence_ids === undefined || (strings(row.evidence_ids) && row.evidence_ids.every((id) => object(value.evidence[id])))))),
 };
 
 export async function readJson(response, validate = () => true) {
@@ -51,7 +52,7 @@ export async function readJson(response, validate = () => true) {
     const message = Array.isArray(details)
       ? details.map((entry) => entry?.msg).filter((item) => typeof item === "string").join("; ")
       : typeof details === "string" ? details : "";
-    throw new Error(message || "Request failed (" + response.status + ").");
+    throw Object.assign(new Error(message || "Request failed (" + response.status + ")."), { status: response.status });
   }
   if (body === undefined || !validate(body)) {
     throw new Error("The audit service returned an invalid response. Please retry.");

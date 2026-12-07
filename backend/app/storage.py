@@ -64,6 +64,12 @@ Index("ix_review_audit_kind_id", reviews.c.audit_id, reviews.c.kind, reviews.c.i
 finding_reviews = table("finding_reviews", audit_key(), Column("source_row", Integer, primary_key=True),
                        Column("status", String(24), nullable=False), Column("reviewed_at", String(32), nullable=False))
 
+assistant_versions = table("assistant_versions", audit_key(), Column("version", Integer, primary_key=True),
+                           Column("draft", JSON, nullable=False), Column("status", String(24), nullable=False),
+                           Column("created_at", String(32), nullable=False), Column("approved_at", String(32)),
+                           Column("feedback", Text, nullable=False), Column("focus", String(16), nullable=False),
+                           Column("revised_from", Integer))
+
 
 def timestamp():
     return datetime.now(timezone.utc).isoformat(timespec="microseconds")
@@ -81,11 +87,13 @@ def open_database(url):
         revision = conn.scalar(select(schema_revision.c.version))
         if revision is None:
             metadata.create_all(conn)
-            conn.execute(schema_revision.insert().values(version=2))
-        elif revision == 1:
-            finding_reviews.create(conn, checkfirst=True)
-            conn.execute(schema_revision.update().values(version=2))
-        elif revision != 2:
+            conn.execute(schema_revision.insert().values(version=3))
+        elif revision in (1, 2):
+            if revision == 1:
+                finding_reviews.create(conn, checkfirst=True)
+            assistant_versions.create(conn, checkfirst=True)
+            conn.execute(schema_revision.update().values(version=3))
+        elif revision != 3:
             raise RuntimeError("Unsupported audit database schema revision.")
     return engine
 

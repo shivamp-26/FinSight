@@ -44,7 +44,7 @@ export function AuditReview({ audit, onSaved }) {
   );
 }
 
-export default function AuditHistory({ onOpen, onDelete }) {
+export default function AuditHistory({ onOpen, onDelete, emptyState, auditBusy }) {
   const [rows, setRows] = useState([]);
   const [offset, setOffset] = useState(0);
   const [reload, setReload] = useState(0);
@@ -93,7 +93,7 @@ export default function AuditHistory({ onOpen, onDelete }) {
       <h2>Audit History</h2>
       {error && <p className="error" role="alert">{error} <button onClick={() => setReload((value) => value + 1)}>Retry</button></p>}
       {busy && <p role="status">Loading audit history…</p>}
-      {!busy && !error && !rows.length && <p>No audits on this page.</p>}
+      {!busy && !error && !rows.length && (offset ? <p>No audits on this page.</p> : emptyState)}
       {rows.length > 0 && <div className="table-wrap">
         <table className="table">
           <thead><tr><th>Audit identifier</th><th>Dataset</th><th>Transactions</th><th>Flagged</th><th>Audit date</th><th>Review status</th><th>Actions</th></tr></thead>
@@ -102,8 +102,8 @@ export default function AuditHistory({ onOpen, onDelete }) {
             <td>{audit.transaction_count.toLocaleString()}</td><td>{audit.flagged_count.toLocaleString()}</td>
             <td>{new Date(audit.completed_at).toLocaleString()}</td><td>{audit.review_status}</td>
             <td><div className="history-actions">
-              <button disabled={busy} onClick={() => open(audit.id)}>View report</button>
-              <button disabled={busy} onClick={() => remove(audit)}>Delete</button>
+              <button disabled={busy || auditBusy} onClick={() => open(audit.id)}>View report</button>
+              <button disabled={busy || auditBusy} onClick={() => remove(audit)}>Delete</button>
             </div></td>
           </tr>)}</tbody>
         </table>

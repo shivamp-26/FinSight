@@ -45,11 +45,13 @@ flowchart LR
 
 ## Application workflow
 
-1. Open **Upload and Analyze**. Choose the [synthetic demo ledger](backend/sample_data/sample_transactions.csv) or map a custom CSV. The browser creates or reuses a local workspace credential.
+1. Start from the welcome dashboard. **Try Demo Audit** sends the bundled [synthetic CSV](backend/sample_data/sample_transactions.csv) through the same upload API as a custom ledger. Choose **Start New Audit** to upload your own file, or open a saved audit from Recent Audits. The browser creates or reuses a local workspace credential.
 2. Review the **Overview** and **Financial Analytics**. Check dropped records, then filter the saved analysis by dates, vendor, or risk. The overview and original PDF cover the full uploaded ledger.
 3. Open **Risk Investigation**. Search by CSV record number, vendor, or date, filter the flagged rows, inspect their statistical or model reasons, and save transaction-level dispositions.
 4. Generate an **AI Audit Assistant** draft. Choose local prioritization or opt in to Gemini if configured. Approve the draft or record that changes are requested.
 5. Reopen the audit from **Audit History**, record audit-level notes and status, download the original PDF, or delete the audit and its related records.
+
+Before a ledger is selected, each module previews the tools available after analysis. Upload a ledger or run the same demo from any empty module. The selected audit stays active as you switch tabs and is restored after a page refresh in the same browser tab.
 
 ## Financial analytics pipeline
 
@@ -92,7 +94,9 @@ python -m evaluation.benchmark --output evaluation/results
 | Report drafting | Selects executive highlights and links recommendations and limitations to evidence IDs. |
 | Human review | Records an explicit approval or request for changes against the saved draft. |
 
-Gemini can rank allowlisted evidence IDs after the reviewer opts in. The server attaches the original computed values and renders the claims. Prompts exclude raw descriptions, names, amounts, and transaction identifiers. Invalid selections, unavailable credentials, and provider failures fall back to local prioritization. Reviewer decisions remain separate from manual audit and transaction dispositions. Live Gemini has not been verified with real credentials.
+Gemini chooses and ranks allowlisted evidence IDs and follow-up strategies in three stages. The server attaches the original computed values and renders the claims. Prompts exclude raw descriptions, names, amounts, and transaction identifiers. Provider errors appear alongside the local fallback, with completed Gemini stages identified separately. Select a mode and use **Regenerate Insights** to create a fresh version.
+
+**Request changes** records reviewer notes and focus and generates a revision from the same evidence. The workflow uses the selected focus and derived review topics. The original notes stay local. **Approve draft** records approval time and unlocks export of the approved assistant report. This PDF is separate from the original ledger audit PDF. The Versions view shows the submitted feedback and review history. If Gemini cannot complete a revision, the draft is labelled as a fallback and can still be reviewed.
 
 ## Database design
 
@@ -104,7 +108,7 @@ Gemini can rank allowlisted evidence IDs after the reviewer opts in. The server 
 | **financial_analytics**, **audit_reports** | Saved summaries, Benford results, filter options, model settings, and original PDF bytes. |
 | **ai_insights**, **human_reviews**, **finding_reviews** | Assistant drafts and approval decisions, audit review history, and current per-finding status. |
 
-SQLite is the tested database. A schema revision table upgrades revision 1 to revision 2 by adding transaction reviews. Foreign keys and indexed ownership and review queries support retrieval and cascading deletion. PostgreSQL can be configured with SQLAlchemy and an installed driver. It was outside the verification environment. The original CSV upload is discarded after parsing.
+SQLite is the tested database. Schema revision 3 adds versioned assistant drafts while retaining legacy drafts and review events. Foreign keys and indexed ownership and review queries support retrieval and cascading deletion. PostgreSQL can be configured with SQLAlchemy and an installed driver. It was outside the verification environment. The original CSV upload is discarded after parsing.
 
 ## Installation and local setup
 
@@ -140,7 +144,7 @@ Copy [backend/.env.example](backend/.env.example) to **backend/.env** if you req
 | **ALLOWED_ORIGINS** | Explicit frontend origins on localhost or 127.0.0.1, defaulting to port 5173 on both. |
 | **AUDIT_DATABASE_URL** | Unset uses the default SQLite path. Set a SQLAlchemy URL for another location or a supported database driver. |
 | **GEMINI_API_KEY** | Optional server-side credential. An empty value keeps the assistant local. |
-| **GEMINI_MODEL** | gemini-4-neon; set to a Gemini model available to the configured account. |
+| **GEMINI_MODEL** | Defaults to gemini-3.5-flash-lite. Explicit model settings are honored, and the retired gemini-1.5-flash setting resolves to the default. |
 | **VITE_API_BASE_URL** | http://localhost:8000; client API origin. Client-prefixed settings are public. |
 
 ## API overview
@@ -156,9 +160,12 @@ Save the token returned by **POST /api/workspace** and send it as an **Authoriza
 | GET /api/report/{id}/analytics, GET /api/report/{id}/pdf | Filter the saved analysis or retrieve the original PDF. |
 | GET /api/audits/{id}/findings, PUT /api/audits/{id}/findings/{row}/review | Query ranked findings or save a disposition for a source record. |
 | POST /api/audits/{id}/review | Append a timestamped audit-level decision and notes. |
-| GET and POST /api/report/{id}/assistant, POST /api/report/{id}/assistant/review | Retrieve or generate a draft and record a reviewer decision. |
+| GET and POST /api/report/{id}/assistant, POST /api/report/{id}/assistant/review | Retrieve the latest draft, generate a new version, or record a version-specific review decision. |
+| GET /api/report/{id}/assistant/progress and /api/report/{id}/assistant/pdf | Read the current workflow stage or download the latest approved assistant version. |
 
 ## Screenshots
+
+![FinSight welcome dashboard](docs/screenshots/welcome.png)
 
 | View | Screenshot placeholder |
 | --- | --- |
@@ -181,7 +188,7 @@ From **frontend/** run **npm test** and **npm run build**. The recorded QA run p
 
 - The workspace credential is stored in the browser. Shared accounts, credential recovery, organizational authorization, and public deployment are outside this demo. Keep both services on loopback.
 - This benchmark measures synthetic anomalies. Its 235 false positives demonstrate why alert review remains necessary. Evaluation against approved labelled data and calibration across multiple ledgers are future work.
-- Gemini is optional and only prioritizes existing evidence. Live provider behavior and PostgreSQL need separate verification. High-volume concurrent uploads and production capacity have not been evaluated.
+- Gemini is optional and uses existing evidence. Live verification with synthetic data confirmed structured analysis on gemini-3.5-flash-lite and fallback when the configured account hit a quota on gemini-4-neon. PostgreSQL, high-volume concurrent uploads, and production capacity remain outside verification.
 - Future work includes organization-level authentication, retention and backup policies, broader evaluated ledger populations, and documented approval controls for shared deployments. See [ROADMAP.md](ROADMAP.md).
 
 ## Data rights, provenance, and attribution

@@ -16,6 +16,7 @@ from sqlalchemy import String, and_, cast, func, or_, select
 from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 
 from app import storage as db
+from app import assistant_versions as versions
 from app.audit_repository import read_audit, save_audit
 from app.local_safety import LOCAL_HOSTS, MAX_UPLOAD_BYTES, LimitRequestBody, local_origins
 
@@ -26,8 +27,8 @@ from app.analysis.financial import (
     FLAG_LIMIT, build_analytics_frame, filter_options, filter_transactions, summarize_finances,
 )
 from app.analysis.heuristics import round_number_rate
-from app.audit_assistant import build_evidence, public_report, run_workflow
-from app.report.pdf_report import generate_pdf_report
+from app.audit_assistant import build_evidence, public_report, revision_intent, run_workflow
+from app.report.pdf_report import generate_pdf_report, generate_assistant_pdf
 from app.utils.parsing import LedgerParseError, parse_ledger_csv
 
 @asynccontextmanager
@@ -57,12 +58,19 @@ app.add_middleware(TrustedHostMiddleware, allowed_hosts=list(LOCAL_HOSTS), www_r
 Owner = Annotated[str, Depends(db.require_owner)]
 
 
+Focus = Literal["general", "financial", "risk", "quality"]
+
+
 class AssistantRequest(BaseModel):
     allow_external: bool = False
+    version: int | None = Field(default=None, ge=1)
 
 
 class ReviewRequest(BaseModel):
     decision: Literal["approved", "changes_requested"]
+    version: int | None = Field(default=None, ge=1)
+    feedback: str = Field(default="", max_length=2000)
+    focus: Focus = "general"
 
 
 class ManualReview(BaseModel):
@@ -275,49 +283,112 @@ def review_finding(report_id: str, source_row: int, request: FindingReview, owne
 def get_assistant(report_id: str, owner: Owner):
     with db.database().connect() as conn:
         db.owned_audit(conn, owner, report_id)
-        draft = conn.execute(select(db.insights.c.draft, db.insights.c.status)
-                             .where(db.insights.c.audit_id == report_id)).mappings().first()
-        return {**draft["draft"], "status": draft["status"]} if draft else None
+        row = versions.latest(conn, report_id)
+        return versions.report_payload(conn, row) if row else None
+
+
+@app.get("/api/report/{report_id}/assistant/progress")
+def get_assistant_progress(report_id: str, owner: Owner):
+    with db.database().connect() as conn:
+        db.owned_audit(conn, owner, report_id)
+    return {"stage": versions.current_progress(report_id)}
 
 
 @app.post("/api/report/{report_id}/assistant")
 def generate_assistant(report_id: str, request: AssistantRequest, owner: Owner):
-    existing = get_assistant(report_id, owner)
-    if existing:
-        return existing
     with db.database().connect() as conn:
         data = read_audit(conn, owner, report_id)
-    draft = public_report(run_workflow({"evidence": build_evidence(
-        data["analytics"], data["data_quality"], data["benford"], data["flagged"],
-        data["summary"]["Model-detected anomalies"],
-    ), "allow_external": request.allow_external}))
+    versions.reserve(report_id)
     try:
         with db.database().begin() as conn:
             db.owned_audit(conn, owner, report_id)
-            conn.execute(db.insights.insert().values(audit_id=report_id, draft=draft, status=draft["status"],
-                                                     created_at=db.timestamp()))
-    except IntegrityError:
-        existing = get_assistant(report_id, owner)
-        if existing:
-            return existing
-        raise
-    return draft
+            prior = versions.latest(conn, report_id, backfill=True)
+            if request.version is not None and (not prior or request.version != prior["version"]):
+                raise HTTPException(409, "The assistant version changed. Refresh and retry.")
+            high_flags = conn.scalar(select(func.count()).select_from(db.scores).where(
+                db.scores.c.audit_id == report_id, db.scores.c.risk == "high", db.scores.c.finding.is_not(None),
+            ))
+        revised = bool(prior and prior["status"] == "changes_requested")
+        state = {
+            "evidence": build_evidence(data["analytics"], data["data_quality"], data["benford"], data["flagged"],
+                                       data["summary"]["Model-detected anomalies"]),
+            "allow_external": request.allow_external,
+            "focus": prior["focus"] if revised else "general",
+            "intent": revision_intent(prior["feedback"]) if revised else "general",
+        }
+        draft = public_report(run_workflow(state, lambda stage: versions.mark_progress(report_id, stage)))
+        draft["audit_name"] = data["filename"]
+        draft["metrics"] = {
+            "total_transactions": data["total_transactions"], "flagged_transactions": data["summary"]["Flagged transactions"],
+            "high_risk_findings": high_flags, "risk_distribution": data["analytics"]["risk_distribution"],
+        }
+        row = dict(audit_id=report_id, version=prior["version"] + 1 if prior else 1, draft=draft,
+                   status="revised" if revised else "pending_review", created_at=db.timestamp(), approved_at=None,
+                   feedback=prior["feedback"] if revised else "", focus=state["focus"],
+                   revised_from=prior["version"] if revised else None)
+        try:
+            with db.database().begin() as conn:
+                db.owned_audit(conn, owner, report_id)
+                conn.execute(versions.table.insert().values(**row))
+                return versions.report_payload(conn, row)
+        except IntegrityError:
+            raise HTTPException(409, "Another assistant version was saved first. Refresh and retry.") from None
+    finally:
+        versions.release(report_id)
 
 
 @app.post("/api/report/{report_id}/assistant/review")
 def review_assistant(report_id: str, request: ReviewRequest, owner: Owner):
-    with db.database().begin() as conn:
+    with db.database().connect() as conn:
         db.owned_audit(conn, owner, report_id)
-        status = run_workflow({"decision": request.decision})["status"]
-        updated = conn.execute(db.insights.update().where(
-            db.insights.c.audit_id == report_id, db.insights.c.status == "pending_review",
-        ).values(status=status))
-        if updated.rowcount != 1:
-            raise HTTPException(409, "There is no assistant draft awaiting review.")
-        conn.execute(db.reviews.insert().values(audit_id=report_id, kind="assistant", status=status,
-                                              notes="", reviewed_at=db.timestamp()))
-        draft = conn.scalar(select(db.insights.c.draft).where(db.insights.c.audit_id == report_id))
-        return {**draft, "status": status}
+    if request.decision == "changes_requested" and not request.feedback.strip():
+        raise HTTPException(422, "Reviewer feedback is required to request changes.")
+    versions.reserve(report_id)
+    try:
+        with db.database().begin() as conn:
+            db.owned_audit(conn, owner, report_id)
+            row = versions.latest(conn, report_id, backfill=True)
+            if (not row or row["status"] not in {"pending_review", "revised"}
+                    or request.version is not None and request.version != row["version"]):
+                raise HTTPException(409, "There is no matching assistant draft awaiting review.")
+            reviewed_at = db.timestamp()
+            values = {"status": request.decision}
+            if request.decision == "approved":
+                values["approved_at"] = reviewed_at
+            else:
+                values.update(feedback=request.feedback.strip(), focus=request.focus)
+            result = conn.execute(versions.table.update().where(
+                versions.table.c.audit_id == report_id, versions.table.c.version == row["version"],
+                versions.table.c.status == row["status"],
+            ).values(**values))
+            if result.rowcount != 1:
+                raise HTTPException(409, "The draft changed while the decision was being saved.")
+            conn.execute(db.reviews.insert().values(audit_id=report_id, kind="assistant", status=request.decision,
+                                                  notes=request.feedback.strip(), reviewed_at=reviewed_at))
+            return versions.report_payload(conn, {**row, **values})
+    finally:
+        versions.release(report_id)
+
+
+@app.get("/api/report/{report_id}/assistant/pdf")
+def download_assistant_report(report_id: str, owner: Owner):
+    with db.database().connect() as conn:
+        db.owned_audit(conn, owner, report_id)
+        table = versions.table
+        row = conn.execute(select(table).where(table.c.audit_id == report_id, table.c.status == "approved")
+                           .order_by(table.c.version.desc()).limit(1)).mappings().first()
+        if not row:
+            legacy = versions.latest(conn, report_id)
+            if legacy and legacy["status"] == "approved":
+                row = legacy
+        if not row:
+            raise HTTPException(409, "Approve an assistant draft before exporting it.")
+        snapshot = versions.report_payload(conn, row)
+        snapshot.setdefault("audit_name", read_audit(conn, owner, report_id)["filename"])
+    return Response(generate_assistant_pdf(snapshot), media_type="application/pdf", headers={
+        "Content-Disposition": f'attachment; filename="assistant_audit_v{row["version"]}.pdf"',
+        "Cache-Control": "no-store",
+    })
 
 
 @app.get("/api/report/{report_id}/analytics")

@@ -141,3 +141,38 @@ def generate_pdf_report(
 
     doc.build(story)
     return buf.getvalue()
+
+
+def generate_assistant_pdf(report: dict) -> bytes:
+    """Export the approved assistant version and its supporting evidence."""
+    buffer = io.BytesIO()
+    document = SimpleDocTemplate(buffer, pagesize=letter, title="FinSight approved assistant audit")
+    story = [Paragraph("FinSight approved assistant audit", TITLE_STYLE)]
+    for line in (report["audit_name"], f'Version {report["version"]}', f'Approved {report["approved_at"] or "date unavailable"}'):
+        story.append(Paragraph(escape(line), BODY))
+    evidence = report["evidence"]
+    story.append(Paragraph("Executive priorities", H2))
+    for code in report["executive_summary"]:
+        item = evidence[code]
+        story.append(Paragraph(escape(f'[{code}] {item["title"]} — {item.get("impact", item["detail"])}'), BODY))
+    seen = set()
+    for title, key in (("Financial insights", "financial_summary"), ("Risk findings", "risk_findings"),
+                       ("Data limitations", "limitations")):
+        ids = [code for code in report[key] if code not in seen]
+        if ids:
+            story.append(Paragraph(title, H2))
+        for code in ids:
+            item = evidence[code]
+            seen.add(code)
+            story.append(Paragraph(escape(f'[{code}] {item["title"]} — {item["detail"]}'), BODY))
+            for reason in item.get("reasons", []):
+                story.append(Paragraph(escape(reason), SMALL))
+    if report["recommendations"]:
+        story.append(Paragraph("Corrective actions", H2))
+        for item in report["recommendations"]:
+            refs = ", ".join(item.get("evidence_ids", [item["evidence_id"]]))
+            story.append(Paragraph(escape(f'[{refs}] {item["action"]}'), BODY))
+    story.append(Spacer(1, 12))
+    story.append(Paragraph("Risk signals guide audit review. Confirming fraud requires investigation.", SMALL))
+    document.build(story)
+    return buffer.getvalue()

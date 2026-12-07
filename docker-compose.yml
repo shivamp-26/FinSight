@@ -13,6 +13,7 @@ services:
     working_dir: /app
     volumes:
       - ./frontend:/app
+      - ./backend/sample_data/sample_transactions.csv:/backend/sample_data/sample_transactions.csv:ro
     command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
     ports:
       - "127.0.0.1:5173:5173"

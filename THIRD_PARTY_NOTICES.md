@@ -6,6 +6,8 @@ FinSight includes an inherited application workspace and subsequent additions. T
 
 The public AuditTrail AI repository, maintained by Harshitha Yallamati, describes the reference application. Its public root and README showed no license during this review. Verify the provenance of the supplied baseline and obtain any required permission before redistribution. This repository declares no blanket license for the inherited application. The [demo-data permission](backend/sample_data/README.md) applies only to the two replacement fixture files. [AuditTrail AI](https://github.com/Harshitha-Yallamati/AuditTrailAI) · [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
 
+The release review found byte-for-byte matches with upstream in `frontend/src/components/BenfordChart.jsx`, `frontend/src/components/SummaryCards.jsx`, and `frontend/src/main.jsx`. These files are also present in the history reachable from the configured remote `main`. Confirm redistribution rights before using this history for a public release.
+
 ## Package terms
 
 The figures below summarize the package terms declared by the installed distributions. Preserve the original copyright, license, and notice files when redistributing a dependency or its binaries. Some distributions, including NumPy, SciPy, and Matplotlib, carry additional notices for bundled components. Their shipped license and notice files are authoritative.

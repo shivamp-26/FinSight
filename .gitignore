@@ -33,6 +33,8 @@ Thumbs.db
 
 # Local audit database
 backend/data/
+backend/uploads/
+uploads/
 *.sqlite
 *.sqlite3
 *.sqlite3-*
@@ -41,3 +43,24 @@ backend/data/
 *.log
 playwright-report/
 test-results/
+
+# Internal notes and scratch output
+/ROADMAP.md
+/PROJECT_METRICS.md
+/RESUME_INSIGHTS.md
+/PROJECT_HEALTH_REPORT.md
+/QA_REPORT.md
+/RELEASE_REVIEW.md
+/backend/run.txt
+/backend/app/models/__init__.py
+/render.yaml
+*.tmp
+*.bak
+scratch/
+tmp/
+
+# Keep the documented benchmark artifacts only
+/backend/evaluation/results/*
+!/backend/evaluation/results/results.json
+!/backend/evaluation/results/confusion_matrix.png
+!/backend/evaluation/results/feature_importance.png

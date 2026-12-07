@@ -1,4 +1,4 @@
-# FinSight
+# FinSight — AI-Powered Financial Audit & Risk Analytics
 
 FinSight is a local financial audit and risk analytics platform. It imports transaction ledgers, checks data quality, calculates financial trends, and ranks unusual transactions for review. Analysts can inspect the evidence, record dispositions, and download the original audit PDF. Use the application as a single-user demonstration with synthetic or approved test data.
 
@@ -182,14 +182,14 @@ python -m pip install -r requirements-dev.txt
 python -m pytest -q
 ~~~
 
-From **frontend/** run **npm test** and **npm run build**. The recorded QA run passed **29 backend tests, 14 subtests, and 3 frontend tests**. Chrome verified the six views, upload validation, filtering, persistent transaction review, assistant approval, PDF download, and history recovery after a backend restart. The [QA report](QA_REPORT.md) documents the cases tested and remaining limits.
+From **frontend/** run **npm test** and **npm run build**. The recorded verification passed **29 backend tests, 14 subtests, and 4 frontend tests**. Chrome exercised upload validation, analytics filters, audit history after a backend restart, and live Gemini analysis, revision, and approved PDF export with synthetic data.
 
 ## Limitations and future work
 
 - The workspace credential is stored in the browser. Shared accounts, credential recovery, organizational authorization, and public deployment are outside this demo. Keep both services on loopback.
 - This benchmark measures synthetic anomalies. Its 235 false positives demonstrate why alert review remains necessary. Evaluation against approved labelled data and calibration across multiple ledgers are future work.
 - Gemini is optional and uses existing evidence. Live verification with synthetic data confirmed structured analysis on gemini-3.5-flash-lite and fallback when the configured account hit a quota on gemini-4-neon. PostgreSQL, high-volume concurrent uploads, and production capacity remain outside verification.
-- Future work includes organization-level authentication, retention and backup policies, broader evaluated ledger populations, and documented approval controls for shared deployments. See [ROADMAP.md](ROADMAP.md).
+- Future work includes organization-level authentication, retention and backup policies, and evaluation on approved labelled ledgers.
 
 ## Data rights, provenance, and attribution
 

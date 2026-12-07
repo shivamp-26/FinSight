@@ -98,7 +98,7 @@ export default function AuditHistory({ onOpen, onDelete }) {
         <table className="table">
           <thead><tr><th>Audit identifier</th><th>Dataset</th><th>Transactions</th><th>Flagged</th><th>Audit date</th><th>Review status</th><th>Actions</th></tr></thead>
           <tbody>{rows.map((audit) => <tr key={audit.id}>
-            <td title={audit.id}>{audit.id}</td><td>{audit.name}</td>
+            <td title={audit.id}>{audit.id.slice(0, 8)}…</td><td>{audit.name}</td>
             <td>{audit.transaction_count.toLocaleString()}</td><td>{audit.flagged_count.toLocaleString()}</td>
             <td>{new Date(audit.completed_at).toLocaleString()}</td><td>{audit.review_status}</td>
             <td><div className="history-actions">

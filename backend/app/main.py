@@ -326,7 +326,7 @@ def get_analytics(
     owner: Owner,
     start_date: date | None = None,
     end_date: date | None = None,
-    vendor: str | None = None,
+    vendor: str | None = Query(default=None, max_length=200),
     risk: Literal["low", "medium", "high"] | None = None,
 ):
     if start_date and end_date and start_date > end_date:

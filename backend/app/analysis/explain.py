@@ -74,7 +74,7 @@ def build_flagged_transactions(
             "is_model_anomaly": row_is_anomaly,
             "is_duplicate": bool(duplicates.loc[i]),
             "is_round_number": bool(round_numbers.loc[i]),
-            "reasons": reasons or ["Flagged by Isolation Forest."],
+            "reasons": reasons,
         }
         if parsed.date_col:
             val = df.loc[i, parsed.date_col]

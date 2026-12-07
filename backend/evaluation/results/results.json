@@ -1,0 +1,195 @@
+{
+  "benchmark": "Synthetic financial transactions, generator v1",
+  "data_seed": 314159,
+  "model": {
+    "n_estimators": 200,
+    "random_state": 42,
+    "contamination": 0.07
+  },
+  "versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "shap": "0.46.0",
+    "matplotlib": "3.9.2"
+  },
+  "splits": {
+    "train": {
+      "first_date": "2025-01-01",
+      "last_date": "2025-06-30",
+      "rows": 2242,
+      "labelled_anomalies": 108
+    },
+    "validation": {
+      "first_date": "2025-07-01",
+      "last_date": "2025-09-30",
+      "rows": 1127,
+      "labelled_anomalies": 54
+    },
+    "test": {
+      "first_date": "2025-10-01",
+      "last_date": "2025-12-31",
+      "rows": 1119,
+      "labelled_anomalies": 54
+    }
+  },
+  "score": "negative IsolationForest.score_samples; larger values are more unusual",
+  "validation_selected_threshold": 0.5017576912102152,
+  "training_contamination_threshold": 0.6220584834069991,
+  "test": {
+    "precision": 0.12962962962962962,
+    "recall": 0.6481481481481481,
+    "f1": 0.21604938271604937,
+    "pr_auc_trapezoidal": 0.08001973655577549,
+    "average_precision": 0.08217597622293871,
+    "confusion_matrix": [
+      [
+        830,
+        235
+      ],
+      [
+        19,
+        35
+      ]
+    ]
+  },
+  "test_at_training_contamination": {
+    "precision": 0.0136986301369863,
+    "recall": 0.018518518518518517,
+    "f1": 0.015748031496062992,
+    "pr_auc_trapezoidal": 0.08001973655577549,
+    "average_precision": 0.08217597622293871,
+    "confusion_matrix": [
+      [
+        993,
+        72
+      ],
+      [
+        53,
+        1
+      ]
+    ]
+  },
+  "test_errors": {
+    "false_positives": {
+      "by_scenario": [
+        {
+          "scenario": "legitimate large purchase",
+          "errors": 15,
+          "total": 19
+        },
+        {
+          "scenario": "legitimate refund",
+          "errors": 31,
+          "total": 31
+        },
+        {
+          "scenario": "legitimate round payment",
+          "errors": 56,
+          "total": 56
+        },
+        {
+          "scenario": "ordinary purchase",
+          "errors": 133,
+          "total": 959
+        }
+      ],
+      "examples": [
+        {
+          "transaction_id": 4478,
+          "amount": 900.0,
+          "scenario": "legitimate round payment",
+          "score": 0.7229770308148656
+        },
+        {
+          "transaction_id": 4472,
+          "amount": -76.81,
+          "scenario": "legitimate refund",
+          "score": 0.7222740280442321
+        },
+        {
+          "transaction_id": 3572,
+          "amount": -17.28,
+          "scenario": "legitimate refund",
+          "score": 0.7168459836704519
+        },
+        {
+          "transaction_id": 3845,
+          "amount": -1477.06,
+          "scenario": "legitimate refund",
+          "score": 0.7121403433920221
+        },
+        {
+          "transaction_id": 3733,
+          "amount": 500.0,
+          "scenario": "legitimate round payment",
+          "score": 0.707662646008509
+        }
+      ]
+    },
+    "false_negatives": {
+      "by_scenario": [
+        {
+          "scenario": "large unauthorized payment",
+          "errors": 0,
+          "total": 18
+        },
+        {
+          "scenario": "ordinary-looking unauthorized payment",
+          "errors": 16,
+          "total": 18
+        },
+        {
+          "scenario": "unauthorized weekend payment",
+          "errors": 3,
+          "total": 18
+        }
+      ],
+      "examples": [
+        {
+          "transaction_id": 3866,
+          "amount": 155.08,
+          "scenario": "ordinary-looking unauthorized payment",
+          "score": 0.35427436605584495
+        },
+        {
+          "transaction_id": 4160,
+          "amount": 137.71,
+          "scenario": "ordinary-looking unauthorized payment",
+          "score": 0.35573653486280893
+        },
+        {
+          "transaction_id": 3548,
+          "amount": 127.79,
+          "scenario": "ordinary-looking unauthorized payment",
+          "score": 0.35582474659233126
+        },
+        {
+          "transaction_id": 3476,
+          "amount": 162.86,
+          "scenario": "ordinary-looking unauthorized payment",
+          "score": 0.35606538524691084
+        },
+        {
+          "transaction_id": 3959,
+          "amount": 113.79,
+          "scenario": "ordinary-looking unauthorized payment",
+          "score": 0.35735379762079345
+        }
+      ]
+    }
+  },
+  "tree_shap": {
+    "explained_rows": 1119,
+    "expected_path_length": 12.808533256733856,
+    "maximum_score_reconstruction_error": 2.6645352591003757e-15,
+    "mean_absolute_path_attribution": {
+      "log_amount": 0.9979458567498019,
+      "weekend": 0.9042118634489331,
+      "round_amount": 0.613360517089306,
+      "month_end": 0.4560995509092975,
+      "negative_amount": 0.3803783426440273,
+      "missing_date": 0.0
+    }
+  }
+}

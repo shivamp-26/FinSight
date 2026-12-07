@@ -1,0 +1,1001 @@
+date,vendor,description,amount,account,category
+2025-01-14,Fictional Copper Freight,Demo entry 889,45.51,GL-0550,Logistics
+2025-03-31,Fictional Birch Office,Demo entry 140,10.27,GL-0100,Supplies
+2025-05-01,Fictional Birch Office,Demo entry 248,55.59,GL-0100,Supplies
+2025-05-01,Fictional Lantern IT,Demo entry 106,330.79,GL-0300,Technology
+2025-02-02,Fictional Blue Dune Facilities,Demo entry 679,51.75,GL-0420,Facilities
+2025-08-28,Fictional Blue Dune Facilities,Demo entry 534,1009.69,GL-0420,Facilities
+2025-02-14,Fictional North Loop Travel,Demo entry 476,833.23,GL-0210,Travel
+2025-05-08,Fictional North Loop Travel,Demo entry 942,87.13,GL-0210,Travel
+2025-09-04,Fictional Blue Dune Facilities,Demo entry 533,843.43,GL-0420,Facilities
+2025-01-17,Fictional Copper Freight,Demo entry 909,58.09,GL-0550,Logistics
+2025-12-05,Fictional Blue Dune Facilities,Demo exceptional payment,28000.00,GL-0420,Facilities
+2025-12-29,Fictional Copper Freight,Demo entry 908,484.31,GL-0550,Logistics
+2025-01-21,Fictional Birch Office,Demo entry 716,115.44,GL-0100,Supplies
+2025-02-23,Fictional Copper Freight,Demo entry 901,8.93,GL-0550,Logistics
+2025-02-02,Fictional Blue Dune Facilities,Demo entry 736,1345.32,GL-0420,Facilities
+2025-09-07,Fictional Birch Office,Demo entry 558,24.66,GL-0100,Supplies
+2025-03-27,Fictional Copper Freight,Demo entry 579,37.42,GL-0550,Logistics
+2025-08-03,Fictional Birch Office,Demo entry 591,212.10,GL-0100,Supplies
+2025-01-10,Fictional Lantern IT,Demo entry 407,1060.03,GL-0300,Technology
+2025-11-01,Fictional North Loop Travel,Demo entry 433,121.35,GL-0210,Travel
+2025-08-04,Fictional North Loop Travel,Demo entry 99,170.11,GL-0210,Travel
+2025-08-24,Fictional Lantern IT,Demo entry 538,236.35,GL-0300,Technology
+2025-12-24,Fictional North Loop Travel,Demo entry 66,124.76,GL-0210,Travel
+2025-10-22,Fictional Birch Office,Demo entry 143,36.01,GL-0100,Supplies
+2025-07-11,Fictional Copper Freight,Demo entry 805,32.40,GL-0550,Logistics
+2025-07-23,Fictional North Loop Travel,Demo entry 667,102.54,GL-0210,Travel
+2025-09-29,Fictional Copper Freight,Demo entry 474,-161.26,GL-0550,Logistics
+2025-05-01,Fictional Copper Freight,Demo entry 912,109.07,GL-0550,Logistics
+2025-04-10,Fictional Blue Dune Facilities,Demo entry 442,489.90,GL-0420,Facilities
+2025-01-23,Fictional Blue Dune Facilities,Demo entry 21,223.78,GL-0420,Facilities
+2025-12-19,Fictional Copper Freight,Demo entry 302,-200.29,GL-0550,Logistics
+2025-08-07,Fictional North Loop Travel,Demo entry 172,305.16,GL-0210,Travel
+2025-08-30,Fictional Birch Office,Demo entry 24,45.46,GL-0100,Supplies
+2025-02-25,Fictional North Loop Travel,Demo entry 688,126.38,GL-0210,Travel
+2025-03-26,Fictional North Loop Travel,Demo entry 418,1234.23,GL-0210,Travel
+2025-09-09,Fictional Birch Office,Demo entry 572,190.67,GL-0100,Supplies
+2025-10-01,Fictional North Loop Travel,Demo entry 678,41.67,GL-0210,Travel
+2025-07-06,Fictional North Loop Travel,Demo entry 98,31.76,GL-0210,Travel
+2025-02-12,Fictional Blue Dune Facilities,Demo entry 260,591.99,GL-0420,Facilities
+2025-05-08,Fictional Lantern IT,Demo entry 632,3801.50,GL-0300,Technology
+2025-05-26,Fictional Lantern IT,Demo entry 37,490.10,GL-0300,Technology
+2025-12-01,Fictional North Loop Travel,Demo entry 251,3029.69,GL-0210,Travel
+2025-03-02,Fictional Copper Freight,Demo entry 23,82.20,GL-0550,Logistics
+2025-10-21,Fictional North Loop Travel,Demo entry 851,215.36,GL-0210,Travel
+2025-10-25,Fictional Copper Freight,Demo entry 689,-454.08,GL-0550,Logistics
+2025-04-08,Fictional Lantern IT,Demo entry 114,1172.28,GL-0300,Technology
+2025-09-23,Fictional Blue Dune Facilities,Demo entry 732,-88.99,GL-0420,Facilities
+2025-05-08,Fictional North Loop Travel,Demo entry 417,811.53,GL-0210,Travel
+2025-12-28,Fictional Copper Freight,Demo entry 130,-22.40,GL-0550,Logistics
+2025-06-09,Fictional Blue Dune Facilities,Demo entry 941,373.59,GL-0420,Facilities
+2025-01-29,Fictional Blue Dune Facilities,Demo entry 504,702.29,GL-0420,Facilities
+2025-11-02,Fictional Blue Dune Facilities,Demo entry 698,279.08,GL-0420,Facilities
+2025-06-09,Fictional Blue Dune Facilities,Demo entry 803,429.75,GL-0420,Facilities
+2025-02-22,Fictional North Loop Travel,Demo entry 938,523.08,GL-0210,Travel
+2025-10-15,Fictional Blue Dune Facilities,Demo entry 16,842.70,GL-0420,Facilities
+2025-04-21,Fictional Lantern IT,Demo entry 603,-69.25,GL-0300,Technology
+2025-07-07,Fictional Copper Freight,Demo entry 381,31.52,GL-0550,Logistics
+2025-09-18,Fictional Blue Dune Facilities,Demo entry 161,15475.10,GL-0420,Facilities
+2025-12-30,Fictional Blue Dune Facilities,Demo entry 560,-61.34,GL-0420,Facilities
+2025-10-30,Fictional North Loop Travel,Demo entry 443,30.34,GL-0210,Travel
+2025-03-17,Fictional North Loop Travel,Demo entry 951,360.77,GL-0210,Travel
+2025-01-20,Fictional Blue Dune Facilities,Demo entry 785,620.36,GL-0420,Facilities
+2025-11-23,Fictional Copper Freight,Demo entry 312,267.53,GL-0550,Logistics
+2025-08-03,Fictional Copper Freight,Demo entry 415,240.90,GL-0550,Logistics
+2025-12-09,Fictional Birch Office,Demo entry 793,396.67,GL-0100,Supplies
+2025-02-28,Fictional North Loop Travel,Demo entry 371,199.05,GL-0210,Travel
+2025-10-25,Fictional North Loop Travel,Demo entry 247,292.50,GL-0210,Travel
+2025-11-16,Fictional Birch Office,Demo entry 731,28.03,GL-0100,Supplies
+2025-12-14,Fictional Lantern IT,Demo entry 881,666.78,GL-0300,Technology
+2025-07-30,Fictional Lantern IT,Demo entry 46,2200.09,GL-0300,Technology
+2025-08-30,Fictional Blue Dune Facilities,Demo entry 331,244.05,GL-0420,Facilities
+2025-04-04,Fictional Blue Dune Facilities,Demo entry 882,1308.51,GL-0420,Facilities
+2025-06-09,Fictional Lantern IT,Demo entry 314,325.95,GL-0300,Technology
+2025-10-03,Fictional Copper Freight,Demo entry 322,192.13,GL-0550,Logistics
+2025-02-06,Fictional North Loop Travel,Demo entry 269,356.94,GL-0210,Travel
+2025-03-15,Fictional Lantern IT,Demo entry 728,652.43,GL-0300,Technology
+2025-03-15,Fictional Blue Dune Facilities,Demo entry 192,693.51,GL-0420,Facilities
+2025-11-23,Fictional Copper Freight,Demo entry 205,712.36,GL-0550,Logistics
+2025-02-21,Fictional Blue Dune Facilities,Demo entry 268,1452.66,GL-0420,Facilities
+2025-10-26,Fictional North Loop Travel,Demo entry 875,78.70,GL-0210,Travel
+2025-02-03,Fictional Copper Freight,Demo entry 848,1724.30,GL-0550,Logistics
+2025-12-29,Fictional Blue Dune Facilities,Demo entry 715,889.59,GL-0420,Facilities
+2025-11-27,Fictional Birch Office,Demo entry 348,54.68,GL-0100,Supplies
+2025-03-23,Fictional North Loop Travel,Demo entry 568,2909.16,GL-0210,Travel
+2025-10-03,Fictional Lantern IT,Demo entry 366,864.57,GL-0300,Technology
+2025-06-08,Fictional Lantern IT,Demo entry 413,285.47,GL-0300,Technology
+2025-04-02,Fictional Blue Dune Facilities,Demo entry 231,115.81,GL-0420,Facilities
+2025-07-20,Fictional Birch Office,Demo entry 121,20.35,GL-0100,Supplies
+2025-09-29,Fictional Lantern IT,Demo entry 817,231.04,GL-0300,Technology
+2025-09-06,Fictional Lantern IT,Demo entry 383,364.15,GL-0300,Technology
+2025-08-31,Fictional Blue Dune Facilities,Demo entry 80,1174.90,GL-0420,Facilities
+2025-11-14,Fictional Copper Freight,Demo entry 943,164.39,GL-0550,Logistics
+2025-09-17,Fictional Birch Office,Demo entry 204,11.64,GL-0100,Supplies
+2025-07-18,Fictional Blue Dune Facilities,Demo entry 127,565.91,GL-0420,Facilities
+2025-05-12,Fictional North Loop Travel,Demo entry 675,1420.54,GL-0210,Travel
+2025-04-29,Fictional Copper Freight,Demo entry 797,70.72,GL-0550,Logistics
+2025-11-09,Fictional Lantern IT,Demo entry 445,324.17,GL-0300,Technology
+2025-08-05,Fictional Blue Dune Facilities,Demo entry 26,177.43,GL-0420,Facilities
+2025-12-07,Fictional North Loop Travel,Demo entry 930,2132.60,GL-0210,Travel
+2025-03-30,Fictional Copper Freight,Demo entry 531,136.88,GL-0550,Logistics
+2025-04-13,Fictional North Loop Travel,Demo entry 170,655.18,GL-0210,Travel
+2025-05-30,Fictional Copper Freight,Demo entry 699,442.41,GL-0550,Logistics
+2025-07-11,Fictional Lantern IT,Demo entry 211,363.96,GL-0300,Technology
+2025-10-19,Fictional Blue Dune Facilities,Demo entry 357,991.56,GL-0420,Facilities
+2025-07-24,Fictional North Loop Travel,Demo entry 430,196.96,GL-0210,Travel
+2025-05-23,Fictional Copper Freight,Demo entry 29,18.52,GL-0550,Logistics
+2025-03-03,Fictional Blue Dune Facilities,Demo entry 270,858.02,GL-0420,Facilities
+2025-06-25,Fictional Copper Freight,Demo entry 343,25.90,GL-0550,Logistics
+2025-07-26,Fictional Lantern IT,Demo entry 900,394.14,GL-0300,Technology
+2025-11-07,Fictional Birch Office,Demo entry 346,90.61,GL-0100,Supplies
+2025-08-12,Fictional North Loop Travel,Demo entry 352,126.69,GL-0210,Travel
+2025-06-30,Fictional North Loop Travel,Demo entry 658,154.98,GL-0210,Travel
+2025-12-17,Fictional Lantern IT,Demo entry 782,2411.31,GL-0300,Technology
+2025-03-21,Fictional North Loop Travel,Demo entry 646,-183.32,GL-0210,Travel
+2025-11-01,Fictional Lantern IT,Demo entry 203,966.38,GL-0300,Technology
+2025-03-08,Fictional North Loop Travel,Demo entry 493,67.56,GL-0210,Travel
+2025-05-20,Fictional Lantern IT,Demo entry 372,105.78,GL-0300,Technology
+2025-12-26,Fictional Blue Dune Facilities,Demo entry 240,2127.38,GL-0420,Facilities
+2025-07-11,Fictional Lantern IT,Demo entry 794,781.18,GL-0300,Technology
+2025-09-20,Fictional Copper Freight,Demo entry 122,471.04,GL-0550,Logistics
+2025-03-05,Fictional Blue Dune Facilities,Demo entry 457,80.88,GL-0420,Facilities
+2025-07-06,Fictional Birch Office,Demo entry 737,87.53,GL-0100,Supplies
+2025-10-07,Fictional Birch Office,Demo entry 920,130.24,GL-0100,Supplies
+2025-09-11,Fictional North Loop Travel,Demo entry 265,1012.97,GL-0210,Travel
+2025-06-16,Fictional North Loop Travel,Demo entry 188,66.53,GL-0210,Travel
+2025-10-22,Fictional Copper Freight,Demo entry 779,205.73,GL-0550,Logistics
+2025-06-29,Fictional Lantern IT,Demo entry 70,154.97,GL-0300,Technology
+2025-02-13,Fictional Copper Freight,Demo entry 701,54.07,GL-0550,Logistics
+2025-03-12,Fictional North Loop Travel,Demo entry 535,554.56,GL-0210,Travel
+2025-12-11,Fictional North Loop Travel,Demo entry 149,405.89,GL-0210,Travel
+2025-03-10,Fictional Lantern IT,Demo exceptional payment,18000.00,GL-0300,Technology
+2025-10-12,Fictional Copper Freight,Demo exceptional payment,44000.00,GL-0550,Logistics
+2025-10-12,Fictional North Loop Travel,Demo entry 654,190.79,GL-0210,Travel
+2025-08-16,Fictional North Loop Travel,Demo entry 744,159.40,GL-0210,Travel
+2025-07-14,Fictional North Loop Travel,Demo entry 336,33.88,GL-0210,Travel
+2025-05-17,Fictional Lantern IT,Demo entry 905,193.20,GL-0300,Technology
+2025-05-16,Fictional Blue Dune Facilities,Demo entry 436,4448.14,GL-0420,Facilities
+2025-12-12,Fictional Birch Office,Demo entry 278,73.63,GL-0100,Supplies
+2025-11-30,Fictional Lantern IT,Demo entry 279,366.19,GL-0300,Technology
+2025-01-05,Fictional Lantern IT,Demo entry 226,74.61,GL-0300,Technology
+2025-06-25,Fictional Lantern IT,Demo entry 171,2862.68,GL-0300,Technology
+2025-06-22,Fictional Copper Freight,Demo entry 622,252.67,GL-0550,Logistics
+2025-11-08,Fictional Lantern IT,Demo entry 449,1511.53,GL-0300,Technology
+2025-08-18,Fictional Lantern IT,Demo entry 801,488.51,GL-0300,Technology
+2025-01-25,Fictional North Loop Travel,Demo entry 529,1758.46,GL-0210,Travel
+2025-04-18,Fictional Birch Office,Demo entry 911,107.91,GL-0100,Supplies
+2025-12-17,Fictional North Loop Travel,Demo entry 212,36.76,GL-0210,Travel
+2025-07-18,Fictional Blue Dune Facilities,Demo entry 422,470.46,GL-0420,Facilities
+2025-02-03,Fictional Blue Dune Facilities,Demo entry 488,5077.92,GL-0420,Facilities
+2025-03-21,Fictional Copper Freight,Demo entry 208,161.37,GL-0550,Logistics
+2025-05-29,Fictional Birch Office,Demo entry 58,29.45,GL-0100,Supplies
+2025-09-29,Fictional Blue Dune Facilities,Demo entry 435,468.67,GL-0420,Facilities
+2025-05-26,Fictional Lantern IT,Demo entry 174,240.96,GL-0300,Technology
+2025-01-08,Fictional North Loop Travel,Demo entry 709,86.37,GL-0210,Travel
+2025-10-28,Fictional North Loop Travel,Demo entry 266,177.39,GL-0210,Travel
+2025-05-18,Fictional Birch Office,Demo entry 809,78.97,GL-0100,Supplies
+2025-12-28,Fictional Blue Dune Facilities,Demo entry 780,482.74,GL-0420,Facilities
+2025-07-19,Fictional Copper Freight,Demo entry 674,212.87,GL-0550,Logistics
+2025-12-23,Fictional Birch Office,Demo entry 692,1.89,GL-0100,Supplies
+2025-10-04,Fictional Copper Freight,Demo entry 34,60.93,GL-0550,Logistics
+2025-05-06,Fictional Blue Dune Facilities,Demo entry 618,404.91,GL-0420,Facilities
+2025-07-01,Fictional Blue Dune Facilities,Demo exceptional payment,18000.00,GL-0420,Facilities
+2025-03-26,Fictional North Loop Travel,Demo entry 299,658.01,GL-0210,Travel
+2025-10-26,Fictional Copper Freight,Demo entry 313,165.32,GL-0550,Logistics
+2025-02-16,Fictional Lantern IT,Demo entry 769,168.88,GL-0300,Technology
+2025-03-29,Fictional North Loop Travel,Demo entry 152,1095.62,GL-0210,Travel
+2025-12-31,Fictional Blue Dune Facilities,Demo entry 222,86.29,GL-0420,Facilities
+2025-10-17,Fictional Lantern IT,Demo entry 784,106.26,GL-0300,Technology
+2025-01-08,Fictional Birch Office,Demo entry 598,49.01,GL-0100,Supplies
+2025-02-05,Fictional Blue Dune Facilities,Demo entry 472,1741.96,GL-0420,Facilities
+2025-06-01,Fictional North Loop Travel,Demo entry 800,54.90,GL-0210,Travel
+2025-11-02,Fictional Copper Freight,Demo entry 400,255.70,GL-0550,Logistics
+2025-07-12,Fictional Lantern IT,Demo entry 712,93.21,GL-0300,Technology
+2025-12-11,Fictional North Loop Travel,Demo entry 596,528.76,GL-0210,Travel
+2025-07-31,Fictional Copper Freight,Demo entry 547,1052.49,GL-0550,Logistics
+2025-12-29,Fictional North Loop Travel,Demo entry 354,295.38,GL-0210,Travel
+2025-11-20,Fictional Lantern IT,Demo entry 311,283.99,GL-0300,Technology
+2025-06-30,Fictional Copper Freight,Demo entry 283,50.02,GL-0550,Logistics
+2025-07-13,Fictional Lantern IT,Demo entry 963,528.46,GL-0300,Technology
+2025-04-20,Fictional Birch Office,Demo entry 599,41.77,GL-0100,Supplies
+2025-07-10,Fictional Blue Dune Facilities,Demo entry 657,402.65,GL-0420,Facilities
+2025-01-29,Fictional Lantern IT,Demo entry 454,89.04,GL-0300,Technology
+2025-06-16,Fictional Lantern IT,Demo entry 921,10.16,GL-0300,Technology
+2025-04-19,Fictional Lantern IT,Demo entry 194,109.24,GL-0300,Technology
+2025-03-05,Fictional Copper Freight,Demo entry 569,39.39,GL-0550,Logistics
+2025-11-02,Fictional Birch Office,Demo entry 213,9.28,GL-0100,Supplies
+2025-12-28,Fictional Birch Office,Demo entry 906,56.71,GL-0100,Supplies
+2025-01-28,Fictional Birch Office,Demo entry 330,41.42,GL-0100,Supplies
+2025-07-18,Fictional Birch Office,Demo entry 718,473.58,GL-0100,Supplies
+2025-07-03,Fictional Lantern IT,Demo entry 787,951.68,GL-0300,Technology
+2025-10-25,Fictional Blue Dune Facilities,Demo entry 344,499.63,GL-0420,Facilities
+2025-06-18,Fictional Copper Freight,Demo entry 53,210.76,GL-0550,Logistics
+2025-02-21,Fictional Lantern IT,Demo entry 355,772.40,GL-0300,Technology
+2025-05-03,Fictional North Loop Travel,Demo entry 76,7.39,GL-0210,Travel
+2025-08-21,Fictional Birch Office,Demo entry 877,55.12,GL-0100,Supplies
+2025-09-02,Fictional Blue Dune Facilities,Demo entry 919,142.23,GL-0420,Facilities
+2025-11-14,Fictional Birch Office,Demo entry 308,182.81,GL-0100,Supplies
+2025-06-01,Fictional North Loop Travel,Demo entry 583,389.74,GL-0210,Travel
+2025-01-07,Fictional North Loop Travel,Demo entry 586,159.99,GL-0210,Travel
+2025-12-17,Fictional Blue Dune Facilities,Demo entry 606,636.70,GL-0420,Facilities
+2025-03-29,Fictional Lantern IT,Demo entry 750,251.14,GL-0300,Technology
+2025-01-24,Fictional Birch Office,Demo entry 456,16.34,GL-0100,Supplies
+2025-09-24,Fictional Lantern IT,Demo entry 665,258.38,GL-0300,Technology
+2025-03-07,Fictional Blue Dune Facilities,Demo entry 342,655.84,GL-0420,Facilities
+2025-07-20,Fictional Blue Dune Facilities,Demo entry 916,727.75,GL-0420,Facilities
+2025-11-25,Fictional Birch Office,Demo entry 649,246.58,GL-0100,Supplies
+2025-02-15,Fictional North Loop Travel,Demo entry 858,495.30,GL-0210,Travel
+2025-02-09,Fictional Lantern IT,Demo entry 627,91.93,GL-0300,Technology
+2025-01-20,Fictional Birch Office,Demo entry 643,130.51,GL-0100,Supplies
+2025-03-02,Fictional Lantern IT,Demo entry 610,216.77,GL-0300,Technology
+2025-07-07,Fictional Copper Freight,Demo entry 27,98.61,GL-0550,Logistics
+2025-01-04,Fictional Lantern IT,Demo entry 187,1814.61,GL-0300,Technology
+2025-05-12,Fictional Blue Dune Facilities,Demo entry 896,617.23,GL-0420,Facilities
+2025-03-05,Fictional Lantern IT,Demo entry 288,904.24,GL-0300,Technology
+2025-05-25,Fictional Blue Dune Facilities,Demo entry 249,817.89,GL-0420,Facilities
+2025-03-06,Fictional Lantern IT,Demo entry 73,413.13,GL-0300,Technology
+2025-01-16,Fictional Blue Dune Facilities,Demo entry 500,1498.00,GL-0420,Facilities
+2025-06-04,Fictional North Loop Travel,Demo entry 13,998.33,GL-0210,Travel
+2025-05-05,Fictional Birch Office,Demo entry 582,42.53,GL-0100,Supplies
+2025-06-15,Fictional Birch Office,Demo entry 833,1275.21,GL-0100,Supplies
+2025-09-03,Fictional Blue Dune Facilities,Demo entry 548,139.14,GL-0420,Facilities
+2025-05-25,Fictional Lantern IT,Demo entry 410,51.25,GL-0300,Technology
+2025-02-05,Fictional Copper Freight,Demo entry 264,405.80,GL-0550,Logistics
+2025-04-08,Fictional North Loop Travel,Demo entry 19,156.72,GL-0210,Travel
+2025-09-03,Fictional Lantern IT,Demo entry 227,365.10,GL-0300,Technology
+2025-08-14,Fictional Birch Office,Demo entry 40,16.69,GL-0100,Supplies
+2025-05-17,Fictional Blue Dune Facilities,Demo entry 960,167.46,GL-0420,Facilities
+2025-10-20,Fictional Blue Dune Facilities,Demo entry 868,439.56,GL-0420,Facilities
+2025-09-15,Fictional Blue Dune Facilities,Demo entry 594,256.44,GL-0420,Facilities
+2025-01-02,Fictional Lantern IT,Demo entry 907,187.33,GL-0300,Technology
+2025-11-11,Fictional Lantern IT,Demo entry 440,1688.30,GL-0300,Technology
+2025-10-29,Fictional Lantern IT,Demo entry 256,876.98,GL-0300,Technology
+2025-12-03,Fictional Copper Freight,Demo entry 145,144.87,GL-0550,Logistics
+2025-12-19,Fictional Blue Dune Facilities,Demo entry 297,1128.56,GL-0420,Facilities
+2025-11-01,Fictional Blue Dune Facilities,Demo entry 796,1101.34,GL-0420,Facilities
+2025-09-23,Fictional Birch Office,Demo entry 693,70.50,GL-0100,Supplies
+2025-10-02,Fictional Blue Dune Facilities,Demo entry 280,218.71,GL-0420,Facilities
+2025-08-01,Fictional Copper Freight,Demo entry 641,767.63,GL-0550,Logistics
+2025-09-14,Fictional Copper Freight,Demo entry 923,441.61,GL-0550,Logistics
+2025-10-13,Fictional Birch Office,Demo entry 437,230.83,GL-0100,Supplies
+2025-03-20,Fictional Blue Dune Facilities,Demo entry 846,210.51,GL-0420,Facilities
+2025-03-09,Fictional Blue Dune Facilities,Demo entry 230,2664.30,GL-0420,Facilities
+2025-05-31,Fictional Blue Dune Facilities,Demo entry 15,531.95,GL-0420,Facilities
+2025-11-25,Fictional Blue Dune Facilities,Demo entry 107,390.64,GL-0420,Facilities
+2025-11-13,Fictional North Loop Travel,Demo entry 157,283.51,GL-0210,Travel
+2025-10-19,Fictional Copper Freight,Demo entry 483,135.23,GL-0550,Logistics
+2025-07-20,Fictional Birch Office,Demo entry 893,61.51,GL-0100,Supplies
+2025-02-17,Fictional Birch Office,Demo entry 332,18.25,GL-0100,Supplies
+2025-08-08,Fictional North Loop Travel,Demo entry 335,1283.74,GL-0210,Travel
+2025-04-30,Fictional Birch Office,Demo entry 151,29.62,GL-0100,Supplies
+2025-03-17,Fictional Blue Dune Facilities,Demo entry 129,732.18,GL-0420,Facilities
+2025-07-03,Fictional Copper Freight,Demo entry 939,307.90,GL-0550,Logistics
+2025-10-25,Fictional Birch Office,Demo entry 233,59.69,GL-0100,Supplies
+2025-05-14,Fictional Birch Office,Demo entry 380,32.77,GL-0100,Supplies
+2025-02-17,Fictional Blue Dune Facilities,Demo entry 319,52.42,GL-0420,Facilities
+2025-06-23,Fictional Lantern IT,Demo entry 452,111.81,GL-0300,Technology
+2025-06-16,Fictional Blue Dune Facilities,Demo entry 453,166.62,GL-0420,Facilities
+2025-01-08,Fictional Birch Office,Demo entry 201,353.13,GL-0100,Supplies
+2025-05-21,Fictional Blue Dune Facilities,Demo entry 811,1429.69,GL-0420,Facilities
+2025-11-14,Fictional Copper Freight,Demo exceptional payment,18000.00,GL-0550,Logistics
+2025-06-05,Fictional Blue Dune Facilities,Demo entry 741,44.77,GL-0420,Facilities
+2025-09-24,Fictional Birch Office,Demo entry 478,48.49,GL-0100,Supplies
+2025-04-01,Fictional Birch Office,Demo entry 645,105.61,GL-0100,Supplies
+2025-01-15,Fictional Lantern IT,Demo entry 173,-159.86,GL-0300,Technology
+2025-12-12,Fictional North Loop Travel,Demo entry 100,672.47,GL-0210,Travel
+2025-01-03,Fictional Blue Dune Facilities,Demo entry 897,106.28,GL-0420,Facilities
+2025-10-08,Fictional Lantern IT,Demo entry 955,8.71,GL-0300,Technology
+2025-03-05,Fictional Birch Office,Demo entry 607,305.36,GL-0100,Supplies
+2025-10-03,Fictional North Loop Travel,Demo entry 39,263.56,GL-0210,Travel
+2025-12-11,Fictional Lantern IT,Demo entry 255,423.18,GL-0300,Technology
+2025-04-07,Fictional Copper Freight,Demo entry 219,17.58,GL-0550,Logistics
+2025-08-19,Fictional Lantern IT,Demo entry 487,632.38,GL-0300,Technology
+2025-09-03,Fictional Lantern IT,Demo entry 365,139.64,GL-0300,Technology
+2025-04-11,Fictional North Loop Travel,Demo entry 544,228.79,GL-0210,Travel
+2025-07-20,Fictional North Loop Travel,Demo entry 473,80.26,GL-0210,Travel
+2025-11-10,Fictional Birch Office,Demo entry 225,256.06,GL-0100,Supplies
+2025-04-01,Fictional Blue Dune Facilities,Demo entry 526,717.46,GL-0420,Facilities
+2025-03-23,Fictional Birch Office,Demo entry 950,159.34,GL-0100,Supplies
+2025-08-11,Fictional Birch Office,Demo entry 137,73.91,GL-0100,Supplies
+2025-06-01,Fictional North Loop Travel,Demo entry 177,1536.05,GL-0210,Travel
+2025-07-18,Fictional Birch Office,Demo entry 762,274.01,GL-0100,Supplies
+2025-10-17,Fictional Birch Office,Demo entry 179,15.15,GL-0100,Supplies
+2025-06-26,Fictional Blue Dune Facilities,Demo entry 621,70.71,GL-0420,Facilities
+2025-12-27,Fictional Lantern IT,Demo entry 147,561.85,GL-0300,Technology
+2025-01-06,Fictional North Loop Travel,Demo entry 647,823.15,GL-0210,Travel
+2025-07-20,Fictional Lantern IT,Demo entry 6,413.96,GL-0300,Technology
+2025-05-09,Fictional Lantern IT,Demo entry 826,341.32,GL-0300,Technology
+2025-07-05,Fictional Blue Dune Facilities,Demo entry 403,2175.92,GL-0420,Facilities
+2025-03-15,Fictional North Loop Travel,Demo entry 376,334.97,GL-0210,Travel
+2025-08-23,Fictional Birch Office,Demo entry 859,55.16,GL-0100,Supplies
+2025-03-27,Fictional Birch Office,Demo entry 834,89.42,GL-0100,Supplies
+2025-02-01,Fictional Blue Dune Facilities,Demo entry 444,5223.64,GL-0420,Facilities
+2025-02-14,Fictional Lantern IT,Demo entry 477,308.73,GL-0300,Technology
+2025-01-16,Fictional Birch Office,Demo entry 827,164.80,GL-0100,Supplies
+2025-10-04,Fictional Copper Freight,Demo entry 34,60.93,GL-0550,Logistics
+2025-02-28,Fictional Birch Office,Demo entry 142,54.24,GL-0100,Supplies
+2025-12-17,Fictional Copper Freight,Demo entry 252,105.97,GL-0550,Logistics
+2025-04-15,Fictional Birch Office,Demo exceptional payment,44000.00,GL-0100,Supplies
+2025-12-11,Fictional Blue Dune Facilities,Demo entry 245,635.23,GL-0420,Facilities
+2025-05-14,Fictional Copper Freight,Demo entry 218,528.44,GL-0550,Logistics
+2025-06-16,Fictional Copper Freight,Demo entry 854,45.10,GL-0550,Logistics
+2025-11-21,Fictional Copper Freight,Demo entry 513,336.88,GL-0550,Logistics
+2025-12-03,Fictional Birch Office,Demo entry 239,88.51,GL-0100,Supplies
+2025-02-20,Fictional Blue Dune Facilities,Demo entry 806,2102.69,GL-0420,Facilities
+2025-10-18,Fictional Blue Dune Facilities,Demo entry 571,305.95,GL-0420,Facilities
+2025-03-29,Fictional North Loop Travel,Demo entry 813,275.21,GL-0210,Travel
+2025-08-03,Fictional Lantern IT,Demo entry 886,1076.22,GL-0300,Technology
+2025-08-22,Fictional Lantern IT,Demo entry 585,564.93,GL-0300,Technology
+2025-10-14,Fictional Copper Freight,Demo entry 807,515.59,GL-0550,Logistics
+2025-10-02,Fictional Birch Office,Demo entry 462,106.85,GL-0100,Supplies
+2025-03-27,Fictional Birch Office,Demo entry 694,120.37,GL-0100,Supplies
+2025-10-10,Fictional Lantern IT,Demo entry 263,421.94,GL-0300,Technology
+2025-09-22,Fictional Lantern IT,Demo entry 620,622.30,GL-0300,Technology
+2025-02-04,Fictional Lantern IT,Demo entry 831,98.21,GL-0300,Technology
+2025-01-15,Fictional Lantern IT,Demo entry 965,318.88,GL-0300,Technology
+2025-07-26,Fictional North Loop Travel,Demo entry 77,122.39,GL-0210,Travel
+2025-06-07,Fictional Birch Office,Demo entry 597,360.11,GL-0100,Supplies
+2025-06-24,Fictional Copper Freight,Demo entry 719,139.25,GL-0550,Logistics
+2025-03-19,Fictional Lantern IT,Demo entry 829,1713.43,GL-0300,Technology
+2025-08-18,Fictional Birch Office,Demo entry 609,43.86,GL-0100,Supplies
+2025-12-06,Fictional Birch Office,Demo entry 871,20.26,GL-0100,Supplies
+2025-10-29,Fictional Birch Office,Demo entry 883,797.60,GL-0100,Supplies
+2025-10-01,Fictional Copper Freight,Demo entry 64,15.61,GL-0550,Logistics
+2025-12-28,Fictional Birch Office,Demo entry 480,165.54,GL-0100,Supplies
+2025-07-28,Fictional Blue Dune Facilities,Demo entry 479,468.12,GL-0420,Facilities
+2025-08-17,Fictional Copper Freight,Demo entry 818,-77.23,GL-0550,Logistics
+2025-09-03,Fictional Blue Dune Facilities,Demo entry 408,1690.18,GL-0420,Facilities
+2025-11-24,Fictional Copper Freight,Demo entry 527,19.73,GL-0550,Logistics
+2025-01-13,Fictional Lantern IT,Demo entry 752,242.66,GL-0300,Technology
+2025-04-10,Fictional North Loop Travel,Demo entry 517,-343.53,GL-0210,Travel
+2025-11-05,Fictional Lantern IT,Demo entry 326,1101.24,GL-0300,Technology
+2025-10-26,Fictional Lantern IT,Demo entry 775,-148.61,GL-0300,Technology
+2025-07-14,Fictional Copper Freight,Demo entry 804,272.97,GL-0550,Logistics
+2025-05-14,Fictional Lantern IT,Demo entry 935,506.89,GL-0300,Technology
+2025-11-10,Fictional Lantern IT,Demo entry 816,88.98,GL-0300,Technology
+2025-01-14,Fictional North Loop Travel,Demo entry 655,1714.14,GL-0210,Travel
+2025-09-14,Fictional North Loop Travel,Demo entry 876,1433.11,GL-0210,Travel
+2025-08-24,Fictional Copper Freight,Demo entry 287,246.38,GL-0550,Logistics
+2025-04-05,Fictional Lantern IT,Demo entry 242,1785.37,GL-0300,Technology
+2025-09-25,Fictional Birch Office,Demo entry 727,60.16,GL-0100,Supplies
+2025-10-17,Fictional North Loop Travel,Demo entry 683,81.17,GL-0210,Travel
+2025-06-26,Fictional Lantern IT,Demo entry 925,695.93,GL-0300,Technology
+2025-02-06,Fictional Birch Office,Demo entry 738,6.54,GL-0100,Supplies
+2025-05-12,Fictional Birch Office,Demo entry 774,124.38,GL-0100,Supplies
+2025-05-30,Fictional Copper Freight,Demo entry 182,575.00,GL-0550,Logistics
+2025-11-12,Fictional Blue Dune Facilities,Demo exceptional payment,18000.00,GL-0420,Facilities
+2025-10-23,Fictional Birch Office,Demo entry 836,91.47,GL-0100,Supplies
+2025-02-17,Fictional North Loop Travel,Demo entry 195,223.79,GL-0210,Travel
+2025-06-23,Fictional Lantern IT,Demo entry 555,2651.83,GL-0300,Technology
+2025-10-10,Fictional North Loop Travel,Demo entry 397,203.48,GL-0210,Travel
+2025-01-13,Fictional Copper Freight,Demo entry 850,533.46,GL-0550,Logistics
+2025-12-15,Fictional Blue Dune Facilities,Demo entry 126,989.12,GL-0420,Facilities
+2025-07-05,Fictional North Loop Travel,Demo entry 273,131.72,GL-0210,Travel
+2025-06-25,Fictional Lantern IT,Demo entry 489,1875.52,GL-0300,Technology
+2025-04-18,Fictional Birch Office,Demo entry 795,184.18,GL-0100,Supplies
+2025-12-04,Fictional Birch Office,Demo entry 849,58.68,GL-0100,Supplies
+2025-09-12,Fictional Birch Office,Demo entry 361,519.44,GL-0100,Supplies
+2025-09-10,Fictional Lantern IT,Demo entry 374,1114.19,GL-0300,Technology
+2025-03-02,Fictional Copper Freight,Demo entry 416,79.50,GL-0550,Logistics
+2025-03-01,Fictional Lantern IT,Demo entry 543,962.53,GL-0300,Technology
+2025-11-14,Fictional Blue Dune Facilities,Demo entry 399,1058.91,GL-0420,Facilities
+2025-12-24,Fictional Copper Freight,Demo entry 595,91.26,GL-0550,Logistics
+2025-10-21,Fictional Blue Dune Facilities,Demo entry 154,1415.70,GL-0420,Facilities
+2025-06-14,Fictional Birch Office,Demo entry 289,21.04,GL-0100,Supplies
+2025-02-15,Fictional Copper Freight,Demo entry 244,78.08,GL-0550,Logistics
+2025-10-06,Fictional Blue Dune Facilities,Demo entry 455,11855.16,GL-0420,Facilities
+2025-09-28,Fictional Copper Freight,Demo entry 902,264.39,GL-0550,Logistics
+2025-07-22,Fictional North Loop Travel,Demo entry 550,833.86,GL-0210,Travel
+2025-06-11,Fictional North Loop Travel,Demo entry 63,384.76,GL-0210,Travel
+2025-11-18,Fictional Birch Office,Demo entry 565,254.17,GL-0100,Supplies
+2025-11-06,Fictional Birch Office,Demo entry 49,89.11,GL-0100,Supplies
+2025-11-19,Fictional North Loop Travel,Demo entry 485,150.20,GL-0210,Travel
+2025-08-02,Fictional Birch Office,Demo entry 388,-40.93,GL-0100,Supplies
+2025-02-21,Fictional Copper Freight,Demo entry 578,308.88,GL-0550,Logistics
+2025-07-23,Fictional Lantern IT,Demo entry 47,1388.90,GL-0300,Technology
+2025-01-25,Fictional North Loop Travel,Demo entry 644,176.51,GL-0210,Travel
+2025-10-20,Fictional Lantern IT,Demo entry 704,429.60,GL-0300,Technology
+2025-11-15,Fictional Blue Dune Facilities,Demo entry 637,447.30,GL-0420,Facilities
+2025-07-14,Fictional Birch Office,Demo entry 772,57.65,GL-0100,Supplies
+2025-06-29,Fictional Lantern IT,Demo entry 132,197.60,GL-0300,Technology
+2025-08-18,Fictional Blue Dune Facilities,Demo entry 309,183.74,GL-0420,Facilities
+2025-02-10,Fictional Lantern IT,Demo entry 286,651.96,GL-0300,Technology
+2025-12-02,Fictional North Loop Travel,Demo entry 536,257.64,GL-0210,Travel
+2025-09-11,Fictional Lantern IT,Demo entry 722,273.79,GL-0300,Technology
+2025-11-28,Fictional Birch Office,Demo entry 267,93.04,GL-0100,Supplies
+2025-09-14,Fictional Blue Dune Facilities,Demo entry 318,291.52,GL-0420,Facilities
+2025-02-19,Fictional Birch Office,Demo entry 970,47.30,GL-0100,Supplies
+2025-01-09,Fictional North Loop Travel,Demo entry 510,189.00,GL-0210,Travel
+2025-05-07,Fictional Blue Dune Facilities,Demo entry 464,545.63,GL-0420,Facilities
+2025-01-11,Fictional Lantern IT,Demo entry 521,200.42,GL-0300,Technology
+2025-08-06,Fictional North Loop Travel,Demo entry 32,187.02,GL-0210,Travel
+2025-09-02,Fictional Blue Dune Facilities,Demo entry 3,537.90,GL-0420,Facilities
+2025-08-20,Fictional Birch Office,Demo entry 166,174.27,GL-0100,Supplies
+2025-04-05,Fictional Blue Dune Facilities,Demo entry 108,2430.92,GL-0420,Facilities
+2025-12-08,Fictional North Loop Travel,Demo entry 742,149.21,GL-0210,Travel
+2025-06-14,Fictional Lantern IT,Demo entry 668,187.20,GL-0300,Technology
+2025-12-20,Fictional North Loop Travel,Demo entry 563,1566.83,GL-0210,Travel
+2025-10-27,Fictional Birch Office,Demo entry 954,9.17,GL-0100,Supplies
+2025-12-05,Fictional Blue Dune Facilities,Demo entry 9,282.56,GL-0420,Facilities
+2025-10-08,Fictional Copper Freight,Demo entry 441,246.85,GL-0550,Logistics
+2025-02-13,Fictional Birch Office,Demo entry 368,282.15,GL-0100,Supplies
+2025-04-26,Fictional North Loop Travel,Demo entry 760,192.57,GL-0210,Travel
+2025-02-13,Fictional North Loop Travel,Demo entry 931,831.13,GL-0210,Travel
+2025-03-23,Fictional Lantern IT,Demo entry 755,59.73,GL-0300,Technology
+2025-06-16,Fictional Birch Office,Demo exceptional payment,18000.00,GL-0100,Supplies
+2025-10-10,Fictional North Loop Travel,Demo entry 105,83.12,GL-0210,Travel
+2025-04-08,Fictional North Loop Travel,Demo entry 8,4469.06,GL-0210,Travel
+2025-10-17,Fictional North Loop Travel,Demo entry 589,356.60,GL-0210,Travel
+2025-04-27,Fictional Birch Office,Demo entry 327,18.84,GL-0100,Supplies
+2025-06-23,Fictional Blue Dune Facilities,Demo entry 629,788.40,GL-0420,Facilities
+2025-04-28,Fictional Lantern IT,Demo entry 115,105.85,GL-0300,Technology
+2025-03-03,Fictional Copper Freight,Demo entry 600,233.62,GL-0550,Logistics
+2025-04-17,Fictional Lantern IT,Demo entry 146,2266.03,GL-0300,Technology
+2025-07-05,Fictional Blue Dune Facilities,Demo entry 867,71.10,GL-0420,Facilities
+2025-02-14,Fictional North Loop Travel,Demo entry 576,241.94,GL-0210,Travel
+2025-06-16,Fictional Blue Dune Facilities,Demo entry 968,1074.99,GL-0420,Facilities
+2025-02-08,Fictional North Loop Travel,Demo entry 751,242.35,GL-0210,Travel
+2025-08-12,Fictional Lantern IT,Demo entry 183,52.87,GL-0300,Technology
+2025-12-15,Fictional Copper Freight,Demo entry 110,518.31,GL-0550,Logistics
+2025-04-25,Fictional Birch Office,Demo entry 305,1227.07,GL-0100,Supplies
+2025-08-22,Fictional Birch Office,Demo entry 735,12.74,GL-0100,Supplies
+2025-06-06,Fictional Copper Freight,Demo entry 680,86.25,GL-0550,Logistics
+2025-12-09,Fictional Copper Freight,Demo entry 18,21.82,GL-0550,Logistics
+2025-09-21,Fictional Copper Freight,Demo entry 138,90.15,GL-0550,Logistics
+2025-04-12,Fictional Blue Dune Facilities,Demo entry 515,460.53,GL-0420,Facilities
+2025-02-13,Fictional Lantern IT,Demo entry 5,396.33,GL-0300,Technology
+2025-03-20,Fictional Birch Office,Demo entry 209,3010.48,GL-0100,Supplies
+2025-01-01,Fictional Copper Freight,Demo entry 492,145.67,GL-0550,Logistics
+2025-11-16,Fictional Blue Dune Facilities,Demo entry 786,608.98,GL-0420,Facilities
+2025-05-03,Fictional North Loop Travel,Demo entry 561,33.03,GL-0210,Travel
+2025-01-04,Fictional Blue Dune Facilities,Demo entry 35,892.82,GL-0420,Facilities
+2025-04-30,Fictional Copper Freight,Demo entry 840,67.95,GL-0550,Logistics
+2025-08-20,Fictional Blue Dune Facilities,Demo entry 466,170.35,GL-0420,Facilities
+2025-11-24,Fictional Copper Freight,Demo entry 870,72.51,GL-0550,Logistics
+2025-10-05,Fictional North Loop Travel,Demo entry 92,62.02,GL-0210,Travel
+2025-04-19,Fictional North Loop Travel,Demo entry 720,3295.63,GL-0210,Travel
+2025-06-29,Fictional Blue Dune Facilities,Demo entry 556,605.49,GL-0420,Facilities
+2025-09-01,Fictional Lantern IT,Demo entry 592,148.17,GL-0300,Technology
+2025-11-18,Fictional Lantern IT,Demo entry 522,990.14,GL-0300,Technology
+2025-09-13,Fictional Birch Office,Demo exceptional payment,65000.00,GL-0100,Supplies
+2025-10-12,Fictional North Loop Travel,Demo entry 557,155.60,GL-0210,Travel
+2025-04-29,Fictional Copper Freight,Demo entry 33,2671.49,GL-0550,Logistics
+2025-11-07,Fictional North Loop Travel,Demo entry 577,455.61,GL-0210,Travel
+2025-06-07,Fictional Lantern IT,Demo entry 385,680.16,GL-0300,Technology
+2025-09-21,Fictional North Loop Travel,Demo entry 764,118.63,GL-0210,Travel
+2025-12-23,Fictional North Loop Travel,Demo entry 496,27.04,GL-0210,Travel
+2025-11-18,Fictional Copper Freight,Demo entry 450,178.93,GL-0550,Logistics
+2025-08-25,Fictional North Loop Travel,Demo entry 525,2151.35,GL-0210,Travel
+2025-09-08,Fictional Blue Dune Facilities,Demo entry 378,1548.27,GL-0420,Facilities
+2025-12-21,Fictional Blue Dune Facilities,Demo entry 232,3163.81,GL-0420,Facilities
+2025-01-28,Fictional Blue Dune Facilities,Demo entry 928,727.36,GL-0420,Facilities
+2025-01-18,Fictional North Loop Travel,Demo entry 888,347.25,GL-0210,Travel
+2025-02-25,Fictional Birch Office,Demo entry 619,137.40,GL-0100,Supplies
+2025-10-26,Fictional Blue Dune Facilities,Demo entry 235,816.00,GL-0420,Facilities
+2025-05-04,Fictional Birch Office,Demo entry 956,79.31,GL-0100,Supplies
+2025-01-25,Fictional Lantern IT,Demo entry 298,1359.14,GL-0300,Technology
+2025-05-16,Fictional Birch Office,Demo entry 86,32.03,GL-0100,Supplies
+2025-09-17,Fictional Birch Office,Demo entry 946,81.04,GL-0100,Supplies
+2025-10-11,Fictional Birch Office,Demo entry 567,32.12,GL-0100,Supplies
+2025-05-26,Fictional Birch Office,Demo entry 947,-29.28,GL-0100,Supplies
+2025-10-27,Fictional Lantern IT,Demo entry 246,52.14,GL-0300,Technology
+2025-01-22,Fictional Copper Freight,Demo entry 398,87.94,GL-0550,Logistics
+2025-09-26,Fictional Blue Dune Facilities,Demo entry 389,872.36,GL-0420,Facilities
+2025-10-30,Fictional Blue Dune Facilities,Demo entry 530,836.36,GL-0420,Facilities
+2025-03-29,Fictional Birch Office,Demo entry 97,11.28,GL-0100,Supplies
+2025-01-20,Fictional Birch Office,Demo entry 2,368.13,GL-0100,Supplies
+2025-04-11,Fictional Birch Office,Demo entry 328,110.79,GL-0100,Supplies
+2025-11-23,Fictional Lantern IT,Demo entry 78,13489.45,GL-0300,Technology
+2025-07-09,Fictional Copper Freight,Demo entry 57,51.50,GL-0550,Logistics
+2025-11-25,Fictional North Loop Travel,Demo entry 51,395.31,GL-0210,Travel
+2025-02-09,Fictional North Loop Travel,Demo entry 884,753.04,GL-0210,Travel
+2025-03-20,Fictional Copper Freight,Demo entry 860,663.31,GL-0550,Logistics
+2025-06-08,Fictional Copper Freight,Demo entry 635,312.64,GL-0550,Logistics
+2025-01-09,Fictional Copper Freight,Demo entry 961,175.84,GL-0550,Logistics
+2025-02-02,Fictional Birch Office,Demo entry 56,226.26,GL-0100,Supplies
+2025-05-04,Fictional Copper Freight,Demo entry 85,247.92,GL-0550,Logistics
+2025-11-27,Fictional Lantern IT,Demo entry 564,183.35,GL-0300,Technology
+2025-12-21,Fictional North Loop Travel,Demo entry 181,4316.43,GL-0210,Travel
+2025-05-13,Fictional Birch Office,Demo entry 724,120.25,GL-0100,Supplies
+2025-03-13,Fictional Blue Dune Facilities,Demo entry 54,90.68,GL-0420,Facilities
+2025-08-02,Fictional Blue Dune Facilities,Demo entry 745,241.22,GL-0420,Facilities
+2025-03-18,Fictional Copper Freight,Demo entry 508,110.42,GL-0550,Logistics
+2025-10-15,Fictional North Loop Travel,Demo entry 537,64.91,GL-0210,Travel
+2025-09-13,Fictional Blue Dune Facilities,Demo entry 75,294.01,GL-0420,Facilities
+2025-08-04,Fictional Birch Office,Demo entry 696,9.53,GL-0100,Supplies
+2025-10-17,Fictional Blue Dune Facilities,Demo entry 862,2022.22,GL-0420,Facilities
+2025-07-06,Fictional Lantern IT,Demo entry 781,392.43,GL-0300,Technology
+2025-03-07,Fictional Birch Office,Demo entry 250,105.49,GL-0100,Supplies
+2025-04-01,Fictional Copper Freight,Demo entry 334,98.84,GL-0550,Logistics
+2025-09-18,Fictional Birch Office,Demo entry 895,13.45,GL-0100,Supplies
+2025-10-18,Fictional Lantern IT,Demo entry 501,134.49,GL-0300,Technology
+2025-08-06,Fictional Blue Dune Facilities,Demo entry 394,283.09,GL-0420,Facilities
+2025-03-26,Fictional Lantern IT,Demo entry 491,1219.72,GL-0300,Technology
+2025-12-10,Fictional Copper Freight,Demo entry 176,306.87,GL-0550,Logistics
+2025-03-10,Fictional Blue Dune Facilities,Demo entry 634,3364.21,GL-0420,Facilities
+2025-05-26,Fictional Lantern IT,Demo entry 37,490.10,GL-0300,Technology
+2025-06-13,Fictional Lantern IT,Demo entry 31,1150.83,GL-0300,Technology
+2025-09-22,Fictional Blue Dune Facilities,Demo entry 721,188.25,GL-0420,Facilities
+2025-08-03,Fictional Lantern IT,Demo entry 7,445.45,GL-0300,Technology
+2025-12-24,Fictional Copper Freight,Demo entry 747,63.47,GL-0550,Logistics
+2025-09-04,Fictional Lantern IT,Demo entry 367,881.28,GL-0300,Technology
+2025-06-15,Fictional North Loop Travel,Demo entry 891,2011.34,GL-0210,Travel
+2025-02-21,Fictional Lantern IT,Demo entry 447,1752.04,GL-0300,Technology
+2025-08-29,Fictional North Loop Travel,Demo entry 684,164.86,GL-0210,Travel
+2025-12-25,Fictional Copper Freight,Demo entry 570,32.53,GL-0550,Logistics
+2025-01-25,Fictional Copper Freight,Demo entry 59,139.12,GL-0550,Logistics
+2025-07-28,Fictional Copper Freight,Demo entry 87,-146.10,GL-0550,Logistics
+2025-09-29,Fictional Blue Dune Facilities,Demo entry 301,691.33,GL-0420,Facilities
+2025-04-06,Fictional Lantern IT,Demo entry 481,220.22,GL-0300,Technology
+2025-06-05,Fictional Blue Dune Facilities,Demo entry 676,304.25,GL-0420,Facilities
+2025-04-03,Fictional Lantern IT,Demo entry 384,580.13,GL-0300,Technology
+2025-12-17,Fictional Birch Office,Demo entry 638,26.68,GL-0100,Supplies
+2025-05-10,Fictional North Loop Travel,Demo entry 861,-27.00,GL-0210,Travel
+2025-09-11,Fictional Blue Dune Facilities,Demo entry 872,1026.83,GL-0420,Facilities
+2025-09-25,Fictional Copper Freight,Demo entry 519,54.09,GL-0550,Logistics
+2025-10-29,Fictional Lantern IT,Demo entry 832,1016.87,GL-0300,Technology
+2025-03-09,Fictional Lantern IT,Demo entry 776,522.33,GL-0300,Technology
+2025-07-07,Fictional Copper Freight,Demo entry 630,168.76,GL-0550,Logistics
+2025-07-06,Fictional Copper Freight,Demo entry 484,510.68,GL-0550,Logistics
+2025-01-29,Fictional Birch Office,Demo entry 325,121.49,GL-0100,Supplies
+2025-12-05,Fictional Lantern IT,Demo entry 163,2466.27,GL-0300,Technology
+2025-09-20,Fictional Blue Dune Facilities,Demo entry 461,480.20,GL-0420,Facilities
+2025-11-04,Fictional Lantern IT,Demo entry 789,275.37,GL-0300,Technology
+2025-02-25,Fictional Copper Freight,Demo entry 69,490.81,GL-0550,Logistics
+2025-05-25,Fictional Copper Freight,Demo entry 964,100.02,GL-0550,Logistics
+2025-11-10,Fictional North Loop Travel,Demo entry 892,64.79,GL-0210,Travel
+2025-01-17,Fictional North Loop Travel,Demo entry 83,401.78,GL-0210,Travel
+2025-05-19,Fictional North Loop Travel,Demo entry 285,223.26,GL-0210,Travel
+2025-11-17,Fictional Birch Office,Demo entry 272,27.75,GL-0100,Supplies
+2025-12-28,Fictional Copper Freight,Demo entry 329,119.32,GL-0550,Logistics
+2025-01-09,Fictional Lantern IT,Demo entry 944,368.00,GL-0300,Technology
+2025-09-21,Fictional Birch Office,Demo entry 89,56.37,GL-0100,Supplies
+2025-02-05,Fictional Lantern IT,Demo entry 967,638.18,GL-0300,Technology
+2025-03-12,Fictional Birch Office,Demo entry 959,114.85,GL-0100,Supplies
+2025-02-15,Fictional North Loop Travel,Demo entry 223,26.99,GL-0210,Travel
+2025-03-12,Fictional Lantern IT,Demo entry 730,256.11,GL-0300,Technology
+2025-08-27,Fictional Lantern IT,Demo entry 612,14477.78,GL-0300,Technology
+2025-11-10,Fictional North Loop Travel,Demo entry 553,218.05,GL-0210,Travel
+2025-03-20,Fictional Copper Freight,Demo entry 118,128.54,GL-0550,Logistics
+2025-10-05,Fictional Blue Dune Facilities,Demo entry 38,66.54,GL-0420,Facilities
+2025-06-04,Fictional Lantern IT,Demo entry 604,434.55,GL-0300,Technology
+2025-04-24,Fictional Birch Office,Demo entry 74,154.77,GL-0100,Supplies
+2025-06-30,Fictional Blue Dune Facilities,Demo entry 257,617.24,GL-0420,Facilities
+2025-02-21,Fictional Birch Office,Demo entry 705,180.57,GL-0100,Supplies
+2025-02-20,Fictional North Loop Travel,Demo entry 717,234.46,GL-0210,Travel
+2025-08-08,Fictional Copper Freight,Demo entry 340,202.06,GL-0550,Logistics
+2025-06-27,Fictional Lantern IT,Demo entry 439,733.99,GL-0300,Technology
+2025-02-21,Fictional Blue Dune Facilities,Demo entry 509,254.63,GL-0420,Facilities
+2025-03-06,Fictional Lantern IT,Demo entry 468,326.75,GL-0300,Technology
+2025-08-01,Fictional North Loop Travel,Demo entry 295,202.78,GL-0210,Travel
+2025-10-05,Fictional Copper Freight,Demo entry 30,16.20,GL-0550,Logistics
+2025-04-29,Fictional North Loop Travel,Demo entry 958,266.38,GL-0210,Travel
+2025-11-25,Fictional North Loop Travel,Demo entry 502,217.34,GL-0210,Travel
+2025-05-15,Fictional Birch Office,Demo entry 623,152.36,GL-0100,Supplies
+2025-09-16,Fictional Birch Office,Demo entry 702,80.64,GL-0100,Supplies
+2025-08-21,Fictional Blue Dune Facilities,Demo entry 22,4173.69,GL-0420,Facilities
+2025-01-29,Fictional Birch Office,Demo entry 393,7.02,GL-0100,Supplies
+2025-01-04,Fictional Birch Office,Demo entry 125,37.53,GL-0100,Supplies
+2025-03-05,Fictional North Loop Travel,Demo entry 304,161.12,GL-0210,Travel
+2025-06-23,Fictional Birch Office,Demo entry 136,6.38,GL-0100,Supplies
+2025-11-01,Fictional Blue Dune Facilities,Demo entry 575,296.10,GL-0420,Facilities
+2025-08-07,Fictional Copper Freight,Demo entry 469,2086.78,GL-0550,Logistics
+2025-02-23,Fictional Birch Office,Demo entry 306,60.62,GL-0100,Supplies
+2025-12-07,Fictional Lantern IT,Demo entry 825,1048.76,GL-0300,Technology
+2025-10-30,Fictional Birch Office,Demo entry 756,102.96,GL-0100,Supplies
+2025-03-13,Fictional North Loop Travel,Demo entry 193,172.85,GL-0210,Travel
+2025-10-16,Fictional Lantern IT,Demo entry 746,3234.90,GL-0300,Technology
+2025-07-06,Fictional Birch Office,Demo entry 356,18.72,GL-0100,Supplies
+2025-10-05,Fictional Blue Dune Facilities,Demo entry 38,66.54,GL-0420,Facilities
+2025-06-10,Fictional Birch Office,Demo entry 899,27.43,GL-0100,Supplies
+2025-06-20,Fictional Blue Dune Facilities,Demo entry 210,428.05,GL-0420,Facilities
+2025-08-21,Fictional Copper Freight,Demo entry 532,72.39,GL-0550,Logistics
+2025-03-26,Fictional North Loop Travel,Demo entry 648,70.69,GL-0210,Travel
+2025-01-25,Fictional Lantern IT,Demo entry 119,721.17,GL-0300,Technology
+2025-08-25,Fictional Lantern IT,Demo entry 723,616.40,GL-0300,Technology
+2025-02-09,Fictional Lantern IT,Demo entry 866,620.34,GL-0300,Technology
+2025-03-28,Fictional North Loop Travel,Demo entry 757,344.64,GL-0210,Travel
+2025-11-23,Fictional Blue Dune Facilities,Demo entry 778,532.36,GL-0420,Facilities
+2025-03-19,Fictional Blue Dune Facilities,Demo entry 710,225.84,GL-0420,Facilities
+2025-08-18,Fictional Copper Freight,Demo exceptional payment,18000.00,GL-0550,Logistics
+2025-02-03,Fictional Lantern IT,Demo entry 117,8269.63,GL-0300,Technology
+2025-07-08,Fictional Birch Office,Demo entry 321,47.17,GL-0100,Supplies
+2025-04-19,Fictional Lantern IT,Demo entry 552,199.12,GL-0300,Technology
+2025-02-28,Fictional Birch Office,Demo entry 835,67.85,GL-0100,Supplies
+2025-11-28,Fictional Blue Dune Facilities,Demo entry 429,176.80,GL-0420,Facilities
+2025-08-21,Fictional Lantern IT,Demo entry 284,174.31,GL-0300,Technology
+2025-02-20,Fictional Copper Freight,Demo entry 50,247.38,GL-0550,Logistics
+2025-10-07,Fictional Lantern IT,Demo entry 516,653.14,GL-0300,Technology
+2025-02-06,Fictional North Loop Travel,Demo entry 966,507.14,GL-0210,Travel
+2025-03-12,Fictional Blue Dune Facilities,Demo entry 733,88.31,GL-0420,Facilities
+2025-01-09,Fictional North Loop Travel,Demo entry 763,396.05,GL-0210,Travel
+2025-08-30,Fictional North Loop Travel,Demo entry 659,324.15,GL-0210,Travel
+2025-08-05,Fictional Blue Dune Facilities,Demo entry 26,177.43,GL-0420,Facilities
+2025-04-08,Fictional Birch Office,Demo entry 448,10.15,GL-0100,Supplies
+2025-03-04,Fictional Birch Office,Demo entry 601,168.76,GL-0100,Supplies
+2025-02-17,Fictional Blue Dune Facilities,Demo entry 93,819.44,GL-0420,Facilities
+2025-05-16,Fictional Lantern IT,Demo entry 695,293.76,GL-0300,Technology
+2025-01-15,Fictional North Loop Travel,Demo entry 72,202.41,GL-0210,Travel
+2025-08-13,Fictional Copper Freight,Demo entry 275,135.71,GL-0550,Logistics
+2025-10-05,Fictional Copper Freight,Demo entry 30,16.20,GL-0550,Logistics
+2025-12-11,Fictional Birch Office,Demo entry 528,46.37,GL-0100,Supplies
+2025-10-19,Fictional Copper Freight,Demo entry 706,471.58,GL-0550,Logistics
+2025-04-04,Fictional Birch Office,Demo entry 91,10.38,GL-0100,Supplies
+2025-10-01,Fictional Birch Office,Demo entry 663,34.84,GL-0100,Supplies
+2025-10-19,Fictional Birch Office,Demo entry 382,16.72,GL-0100,Supplies
+2025-05-09,Fictional Lantern IT,Demo entry 291,5783.79,GL-0300,Technology
+2025-11-29,Fictional Birch Office,Demo entry 507,341.13,GL-0100,Supplies
+2025-12-13,Fictional Copper Freight,Demo entry 202,25.84,GL-0550,Logistics
+2025-04-13,Fictional Blue Dune Facilities,Demo entry 4,368.01,GL-0420,Facilities
+2025-10-22,Fictional Birch Office,Demo entry 748,66.97,GL-0100,Supplies
+2025-02-25,Fictional Birch Office,Demo entry 224,43.79,GL-0100,Supplies
+2025-10-16,Fictional Blue Dune Facilities,Demo entry 580,1608.21,GL-0420,Facilities
+2025-07-25,Fictional Birch Office,Demo entry 616,95.42,GL-0100,Supplies
+2025-04-26,Fictional Lantern IT,Demo entry 863,1017.97,GL-0300,Technology
+2025-04-26,Fictional Birch Office,Demo entry 845,66.29,GL-0100,Supplies
+2025-05-29,Fictional North Loop Travel,Demo entry 549,1776.55,GL-0210,Travel
+2025-07-04,Fictional Blue Dune Facilities,Demo entry 62,389.19,GL-0420,Facilities
+2025-01-09,Fictional Blue Dune Facilities,Demo entry 761,308.85,GL-0420,Facilities
+2025-04-12,Fictional Copper Freight,Demo entry 141,212.81,GL-0550,Logistics
+2025-11-03,Fictional North Loop Travel,Demo entry 812,57.90,GL-0210,Travel
+2025-11-17,Fictional Blue Dune Facilities,Demo entry 470,182.17,GL-0420,Facilities
+2025-04-22,Fictional Lantern IT,Demo entry 587,629.78,GL-0300,Technology
+2025-09-09,Fictional Blue Dune Facilities,Demo entry 948,682.27,GL-0420,Facilities
+2025-08-29,Fictional Copper Freight,Demo entry 707,292.11,GL-0550,Logistics
+2025-01-31,Fictional Blue Dune Facilities,Demo entry 412,777.53,GL-0420,Facilities
+2025-01-11,Fictional Lantern IT,Demo entry 144,493.15,GL-0300,Technology
+2025-10-20,Fictional Copper Freight,Demo entry 524,254.57,GL-0550,Logistics
+2025-02-04,Fictional Lantern IT,Demo entry 917,421.73,GL-0300,Technology
+2025-05-01,Fictional Lantern IT,Demo entry 359,33.91,GL-0300,Technology
+2025-04-16,Fictional North Loop Travel,Demo entry 102,1113.36,GL-0210,Travel
+2025-10-03,Fictional Blue Dune Facilities,Demo entry 276,294.06,GL-0420,Facilities
+2025-07-17,Fictional Lantern IT,Demo entry 44,-127.26,GL-0300,Technology
+2025-05-26,Fictional Copper Freight,Demo entry 363,560.65,GL-0550,Logistics
+2025-12-11,Fictional Lantern IT,Demo entry 379,823.74,GL-0300,Technology
+2025-09-19,Fictional Blue Dune Facilities,Demo entry 611,2277.76,GL-0420,Facilities
+2025-03-10,Fictional North Loop Travel,Demo entry 11,131.58,GL-0210,Travel
+2025-12-27,Fictional Birch Office,Demo entry 277,415.59,GL-0100,Supplies
+2025-04-07,Fictional Copper Freight,Demo entry 497,149.15,GL-0550,Logistics
+2025-06-03,Fictional Lantern IT,Demo entry 913,490.62,GL-0300,Technology
+2025-08-21,Fictional North Loop Travel,Demo entry 133,606.03,GL-0210,Travel
+2025-07-02,Fictional Copper Freight,Demo entry 109,489.16,GL-0550,Logistics
+2025-03-07,Fictional Copper Freight,Demo entry 512,72.59,GL-0550,Logistics
+2025-04-15,Fictional Blue Dune Facilities,Demo entry 855,1316.34,GL-0420,Facilities
+2025-06-24,Fictional Copper Freight,Demo entry 559,36.13,GL-0550,Logistics
+2025-11-08,Fictional North Loop Travel,Demo entry 669,2592.30,GL-0210,Travel
+2025-05-28,Fictional Birch Office,Demo entry 852,227.83,GL-0100,Supplies
+2025-06-12,Fictional Blue Dune Facilities,Demo entry 165,2868.67,GL-0420,Facilities
+2025-09-07,Fictional North Loop Travel,Demo entry 60,129.44,GL-0210,Travel
+2025-08-29,Fictional Copper Freight,Demo entry 431,-29.91,GL-0550,Logistics
+2025-09-09,Fictional Blue Dune Facilities,Demo entry 822,1892.84,GL-0420,Facilities
+2025-01-20,Fictional North Loop Travel,Demo exceptional payment,65000.00,GL-0210,Travel
+2025-11-14,Fictional North Loop Travel,Demo entry 783,350.50,GL-0210,Travel
+2025-09-13,Fictional North Loop Travel,Demo entry 427,320.71,GL-0210,Travel
+2025-10-26,Fictional Copper Freight,Demo entry 148,94.18,GL-0550,Logistics
+2025-01-26,Fictional Blue Dune Facilities,Demo entry 199,164.07,GL-0420,Facilities
+2025-07-26,Fictional Blue Dune Facilities,Demo entry 651,566.45,GL-0420,Facilities
+2025-05-22,Fictional Lantern IT,Demo entry 856,127.86,GL-0300,Technology
+2025-11-25,Fictional Lantern IT,Demo entry 546,401.77,GL-0300,Technology
+2025-04-04,Fictional Birch Office,Demo entry 486,20.38,GL-0100,Supplies
+2025-02-14,Fictional North Loop Travel,Demo entry 824,577.41,GL-0210,Travel
+2025-01-14,Fictional Blue Dune Facilities,Demo entry 65,882.30,GL-0420,Facilities
+2025-04-08,Fictional Lantern IT,Demo entry 639,3982.59,GL-0300,Technology
+2025-08-28,Fictional Lantern IT,Demo entry 467,3453.36,GL-0300,Technology
+2025-01-04,Fictional Blue Dune Facilities,Demo entry 35,892.82,GL-0420,Facilities
+2025-08-24,Fictional Lantern IT,Demo exceptional payment,44000.00,GL-0300,Technology
+2025-04-02,Fictional North Loop Travel,Demo entry 423,298.47,GL-0210,Travel
+2025-07-28,Fictional Copper Freight,Demo entry 94,62.02,GL-0550,Logistics
+2025-06-28,Fictional Lantern IT,Demo entry 228,946.38,GL-0300,Technology
+2025-10-05,Fictional Blue Dune Facilities,Demo entry 879,196.10,GL-0420,Facilities
+2025-06-29,Fictional Blue Dune Facilities,Demo entry 953,502.94,GL-0420,Facilities
+2025-07-28,Fictional Blue Dune Facilities,Demo entry 820,236.80,GL-0420,Facilities
+2025-12-09,Fictional Copper Freight,Demo entry 111,52.12,GL-0550,Logistics
+2025-02-16,Fictional Copper Freight,Demo entry 45,430.51,GL-0550,Logistics
+2025-04-24,Fictional Birch Office,Demo entry 671,79.71,GL-0100,Supplies
+2025-12-10,Fictional Copper Freight,Demo entry 904,-628.35,GL-0550,Logistics
+2025-05-22,Fictional Birch Office,Demo entry 362,102.28,GL-0100,Supplies
+2025-09-28,Fictional Lantern IT,Demo entry 409,180.03,GL-0300,Technology
+2025-01-06,Fictional Birch Office,Demo entry 158,70.79,GL-0100,Supplies
+2025-10-18,Fictional Copper Freight,Demo entry 686,458.23,GL-0550,Logistics
+2025-09-06,Fictional Copper Freight,Demo entry 494,52.59,GL-0550,Logistics
+2025-07-03,Fictional Copper Freight,Demo entry 551,58.05,GL-0550,Logistics
+2025-07-29,Fictional North Loop Travel,Demo entry 164,245.03,GL-0210,Travel
+2025-03-08,Fictional North Loop Travel,Demo entry 734,134.93,GL-0210,Travel
+2025-05-12,Fictional Blue Dune Facilities,Demo entry 661,803.92,GL-0420,Facilities
+2025-06-23,Fictional Lantern IT,Demo entry 514,89.58,GL-0300,Technology
+2025-04-29,Fictional Copper Freight,Demo entry 33,2671.49,GL-0550,Logistics
+2025-01-27,Fictional Copper Freight,Demo entry 197,361.64,GL-0550,Logistics
+2025-12-02,Fictional Blue Dune Facilities,Demo entry 71,784.32,GL-0420,Facilities
+2025-03-31,Fictional Lantern IT,Demo entry 1,-197.42,GL-0300,Technology
+2025-06-27,Fictional Birch Office,Demo entry 499,51.18,GL-0100,Supplies
+2025-12-08,Fictional Lantern IT,Demo entry 828,426.60,GL-0300,Technology
+2025-10-16,Fictional Birch Office,Demo entry 640,22.34,GL-0100,Supplies
+2025-03-07,Fictional North Loop Travel,Demo entry 351,464.02,GL-0210,Travel
+2025-10-03,Fictional North Loop Travel,Demo entry 39,263.56,GL-0210,Travel
+2025-07-27,Fictional Blue Dune Facilities,Demo entry 677,645.88,GL-0420,Facilities
+2025-10-05,Fictional Lantern IT,Demo entry 347,76.10,GL-0300,Technology
+2025-12-26,Fictional Blue Dune Facilities,Demo entry 401,988.87,GL-0420,Facilities
+2025-10-12,Fictional Copper Freight,Demo entry 962,91.52,GL-0550,Logistics
+2025-01-01,Fictional Lantern IT,Demo entry 101,475.03,GL-0300,Technology
+2025-12-27,Fictional Birch Office,Demo entry 198,95.73,GL-0100,Supplies
+2025-01-16,Fictional Blue Dune Facilities,Demo entry 88,340.93,GL-0420,Facilities
+2025-06-19,Fictional Copper Freight,Demo entry 254,786.58,GL-0550,Logistics
+2025-02-15,Fictional North Loop Travel,Demo entry 191,252.55,GL-0210,Travel
+2025-07-13,Fictional Birch Office,Demo entry 887,279.78,GL-0100,Supplies
+2025-04-03,Fictional Lantern IT,Demo entry 396,295.62,GL-0300,Technology
+2025-05-10,Fictional Copper Freight,Demo entry 428,318.63,GL-0550,Logistics
+2025-09-30,Fictional North Loop Travel,Demo entry 293,1448.45,GL-0210,Travel
+2025-05-24,Fictional North Loop Travel,Demo entry 200,209.00,GL-0210,Travel
+2025-10-22,Fictional Copper Freight,Demo entry 767,114.09,GL-0550,Logistics
+2025-01-16,Fictional Blue Dune Facilities,Demo entry 652,367.36,GL-0420,Facilities
+2025-05-21,Fictional North Loop Travel,Demo exceptional payment,18000.00,GL-0210,Travel
+2025-11-15,Fictional Copper Freight,Demo entry 406,212.96,GL-0550,Logistics
+2025-02-07,Fictional North Loop Travel,Demo entry 650,66.56,GL-0210,Travel
+2025-07-15,Fictional Lantern IT,Demo entry 404,543.75,GL-0300,Technology
+2025-01-23,Fictional Birch Office,Demo entry 847,33.45,GL-0100,Supplies
+2025-10-11,Fictional Copper Freight,Demo entry 691,140.83,GL-0550,Logistics
+2025-10-17,Fictional Lantern IT,Demo entry 349,2276.86,GL-0300,Technology
+2025-06-29,Fictional North Loop Travel,Demo entry 624,569.25,GL-0210,Travel
+2025-12-11,Fictional Lantern IT,Demo entry 160,411.20,GL-0300,Technology
+2025-07-12,Fictional North Loop Travel,Demo entry 613,107.21,GL-0210,Travel
+2025-07-18,Fictional North Loop Travel,Demo entry 660,1296.19,GL-0210,Travel
+2025-08-11,Fictional Copper Freight,Demo entry 36,77.87,GL-0550,Logistics
+2025-03-06,Fictional Lantern IT,Demo entry 48,1269.99,GL-0300,Technology
+2025-04-12,Fictional Lantern IT,Demo entry 562,1925.82,GL-0300,Technology
+2025-02-03,Fictional Lantern IT,Demo entry 766,587.87,GL-0300,Technology
+2025-07-07,Fictional Copper Freight,Demo entry 27,98.61,GL-0550,Logistics
+2025-01-24,Fictional Lantern IT,Demo entry 471,195.07,GL-0300,Technology
+2025-08-11,Fictional Copper Freight,Demo entry 36,77.87,GL-0550,Logistics
+2025-05-15,Fictional North Loop Travel,Demo entry 602,1128.66,GL-0210,Travel
+2025-05-10,Fictional North Loop Travel,Demo entry 791,8438.37,GL-0210,Travel
+2025-06-13,Fictional Lantern IT,Demo entry 31,1150.83,GL-0300,Technology
+2025-08-29,Fictional North Loop Travel,Demo entry 465,75.30,GL-0210,Travel
+2025-08-28,Fictional North Loop Travel,Demo entry 670,198.05,GL-0210,Travel
+2025-03-11,Fictional North Loop Travel,Demo entry 821,164.73,GL-0210,Travel
+2025-04-12,Fictional North Loop Travel,Demo entry 844,268.33,GL-0210,Travel
+2025-02-08,Fictional Blue Dune Facilities,Demo entry 414,984.62,GL-0420,Facilities
+2025-07-27,Fictional Copper Freight,Demo entry 542,69.09,GL-0550,Logistics
+2025-05-25,Fictional North Loop Travel,Demo entry 520,254.27,GL-0210,Travel
+2025-10-29,Fictional Lantern IT,Demo entry 243,197.34,GL-0300,Technology
+2025-05-23,Fictional Lantern IT,Demo entry 952,251.48,GL-0300,Technology
+2025-12-21,Fictional Birch Office,Demo entry 842,235.46,GL-0100,Supplies
+2025-11-15,Fictional Birch Office,Demo entry 14,37.84,GL-0100,Supplies
+2025-10-25,Fictional Blue Dune Facilities,Demo entry 539,3825.68,GL-0420,Facilities
+2025-07-11,Fictional Lantern IT,Demo entry 392,427.39,GL-0300,Technology
+2025-11-16,Fictional North Loop Travel,Demo entry 545,305.65,GL-0210,Travel
+2025-12-26,Fictional Blue Dune Facilities,Demo entry 229,231.77,GL-0420,Facilities
+2025-02-23,Fictional Birch Office,Demo entry 681,339.77,GL-0100,Supplies
+2025-09-09,Fictional Birch Office,Demo entry 932,167.87,GL-0100,Supplies
+2025-12-01,Fictional Copper Freight,Demo entry 503,289.85,GL-0550,Logistics
+2025-05-07,Fictional Copper Freight,Demo entry 79,529.68,GL-0550,Logistics
+2025-03-17,Fictional Lantern IT,Demo exceptional payment,28000.00,GL-0300,Technology
+2025-08-13,Fictional North Loop Travel,Demo entry 936,220.48,GL-0210,Travel
+2025-10-10,Fictional Lantern IT,Demo entry 841,113.31,GL-0300,Technology
+2025-07-05,Fictional Lantern IT,Demo entry 339,295.11,GL-0300,Technology
+2025-06-29,Fictional Copper Freight,Demo entry 28,258.20,GL-0550,Logistics
+2025-09-30,Fictional Blue Dune Facilities,Demo entry 608,3513.62,GL-0420,Facilities
+2025-11-15,Fictional Lantern IT,Demo entry 857,1839.91,GL-0300,Technology
+2025-05-24,Fictional North Loop Travel,Demo entry 656,146.08,GL-0210,Travel
+2025-11-15,Fictional Birch Office,Demo entry 333,379.89,GL-0100,Supplies
+2025-12-21,Fictional Copper Freight,Demo entry 237,149.35,GL-0550,Logistics
+2025-06-11,Fictional North Loop Travel,Demo entry 773,227.92,GL-0210,Travel
+2025-07-30,Fictional Lantern IT,Demo entry 391,358.78,GL-0300,Technology
+2025-07-30,Fictional Lantern IT,Demo entry 12,139.57,GL-0300,Technology
+2025-12-28,Fictional Blue Dune Facilities,Demo entry 937,15997.44,GL-0420,Facilities
+2025-07-20,Fictional Blue Dune Facilities,Demo entry 927,2088.05,GL-0420,Facilities
+2025-06-01,Fictional Lantern IT,Demo entry 626,660.86,GL-0300,Technology
+2025-12-22,Fictional Copper Freight,Demo entry 206,39.12,GL-0550,Logistics
+2025-05-10,Fictional North Loop Travel,Demo entry 411,839.89,GL-0210,Travel
+2025-09-08,Fictional Birch Office,Demo entry 207,235.36,GL-0100,Supplies
+2025-06-04,Fictional Birch Office,Demo entry 377,13.40,GL-0100,Supplies
+2025-08-17,Fictional Lantern IT,Demo entry 697,319.85,GL-0300,Technology
+2025-12-24,Fictional Birch Office,Demo entry 700,857.52,GL-0100,Supplies
+2025-06-09,Fictional Birch Office,Demo entry 945,11.99,GL-0100,Supplies
+2025-08-02,Fictional Blue Dune Facilities,Demo entry 765,871.22,GL-0420,Facilities
+2025-07-17,Fictional North Loop Travel,Demo entry 253,81.13,GL-0210,Travel
+2025-01-14,Fictional Birch Office,Demo entry 914,114.60,GL-0100,Supplies
+2025-08-07,Fictional Lantern IT,Demo entry 364,163.56,GL-0300,Technology
+2025-07-30,Fictional Lantern IT,Demo entry 184,510.26,GL-0300,Technology
+2025-08-12,Fictional North Loop Travel,Demo entry 880,354.90,GL-0210,Travel
+2025-02-02,Fictional Blue Dune Facilities,Demo entry 258,2085.19,GL-0420,Facilities
+2025-06-05,Fictional Lantern IT,Demo entry 10,676.52,GL-0300,Technology
+2025-03-12,Fictional Birch Office,Demo entry 739,61.12,GL-0100,Supplies
+2025-10-27,Fictional Blue Dune Facilities,Demo entry 934,2433.51,GL-0420,Facilities
+2025-11-01,Fictional Birch Office,Demo entry 451,396.91,GL-0100,Supplies
+2025-09-18,Fictional Lantern IT,Demo entry 685,205.64,GL-0300,Technology
+2025-11-23,Fictional Copper Freight,Demo entry 482,190.94,GL-0550,Logistics
+2025-11-07,Fictional Birch Office,Demo entry 134,181.98,GL-0100,Supplies
+2025-02-03,Fictional North Loop Travel,Demo entry 150,301.83,GL-0210,Travel
+2025-02-23,Fictional Lantern IT,Demo entry 369,522.13,GL-0300,Technology
+2025-12-18,Fictional Lantern IT,Demo entry 61,532.73,GL-0300,Technology
+2025-03-07,Fictional Lantern IT,Demo entry 777,98.10,GL-0300,Technology
+2025-08-31,Fictional Lantern IT,Demo entry 128,207.07,GL-0300,Technology
+2025-06-11,Fictional Birch Office,Demo entry 221,13.11,GL-0100,Supplies
+2025-06-30,Fictional Blue Dune Facilities,Demo entry 653,3027.49,GL-0420,Facilities
+2025-12-21,Fictional Birch Office,Demo entry 726,715.94,GL-0100,Supplies
+2025-02-17,Fictional Blue Dune Facilities,Demo entry 890,945.67,GL-0420,Facilities
+2025-01-29,Fictional Birch Office,Demo entry 581,46.62,GL-0100,Supplies
+2025-08-14,Fictional Birch Office,Demo entry 40,16.69,GL-0100,Supplies
+2025-12-28,Fictional North Loop Travel,Demo entry 420,302.68,GL-0210,Travel
+2025-05-03,Fictional Copper Freight,Demo entry 753,295.35,GL-0550,Logistics
+2025-11-21,Fictional Birch Office,Demo entry 180,164.22,GL-0100,Supplies
+2025-03-21,Fictional Blue Dune Facilities,Demo entry 135,416.65,GL-0420,Facilities
+2025-05-03,Fictional Lantern IT,Demo entry 353,2394.22,GL-0300,Technology
+2025-07-25,Fictional Copper Freight,Demo entry 341,255.89,GL-0550,Logistics
+2025-02-28,Fictional North Loop Travel,Demo entry 95,787.87,GL-0210,Travel
+2025-09-22,Fictional North Loop Travel,Demo entry 386,69.06,GL-0210,Travel
+2025-05-08,Fictional North Loop Travel,Demo entry 390,1109.33,GL-0210,Travel
+2025-04-08,Fictional Birch Office,Demo entry 605,103.39,GL-0100,Supplies
+2025-08-06,Fictional North Loop Travel,Demo entry 32,187.02,GL-0210,Travel
+2025-10-01,Fictional North Loop Travel,Demo entry 220,110.68,GL-0210,Travel
+2025-11-11,Fictional Birch Office,Demo entry 458,11.74,GL-0100,Supplies
+2025-07-06,Fictional North Loop Travel,Demo entry 421,177.28,GL-0210,Travel
+2025-09-08,Fictional Birch Office,Demo entry 642,6.21,GL-0100,Supplies
+2025-10-24,Fictional Birch Office,Demo entry 898,19.44,GL-0100,Supplies
+2025-03-29,Fictional North Loop Travel,Demo entry 426,1446.78,GL-0210,Travel
+2025-06-07,Fictional Blue Dune Facilities,Demo entry 20,242.52,GL-0420,Facilities
+2025-10-20,Fictional Blue Dune Facilities,Demo entry 743,1476.32,GL-0420,Facilities
+2025-07-07,Fictional Birch Office,Demo entry 425,35.08,GL-0100,Supplies
+2025-04-09,Fictional North Loop Travel,Demo entry 540,62.58,GL-0210,Travel
+2025-01-12,Fictional Blue Dune Facilities,Demo entry 446,564.30,GL-0420,Facilities
+2025-09-26,Fictional North Loop Travel,Demo entry 113,307.51,GL-0210,Travel
+2025-05-11,Fictional Copper Freight,Demo entry 566,353.89,GL-0550,Logistics
+2025-10-23,Fictional Lantern IT,Demo entry 815,3185.66,GL-0300,Technology
+2025-05-13,Fictional Lantern IT,Demo entry 614,230.95,GL-0300,Technology
+2025-11-25,Fictional North Loop Travel,Demo entry 370,128.37,GL-0210,Travel
+2025-08-05,Fictional Blue Dune Facilities,Demo entry 42,264.24,GL-0420,Facilities
+2025-07-17,Fictional Blue Dune Facilities,Demo entry 729,594.78,GL-0420,Facilities
+2025-02-09,Fictional North Loop Travel,Demo entry 759,920.71,GL-0210,Travel
+2025-07-16,Fictional Lantern IT,Demo entry 633,743.85,GL-0300,Technology
+2025-03-27,Fictional Birch Office,Demo entry 690,98.83,GL-0100,Supplies
+2025-02-17,Fictional North Loop Travel,Demo entry 687,814.49,GL-0210,Travel
+2025-06-07,Fictional Copper Freight,Demo entry 924,65.16,GL-0550,Logistics
+2025-08-17,Fictional Birch Office,Demo entry 167,83.93,GL-0100,Supplies
+2025-08-04,Fictional Lantern IT,Demo entry 853,288.74,GL-0300,Technology
+2025-11-07,Fictional Lantern IT,Demo entry 387,1386.81,GL-0300,Technology
+2025-04-30,Fictional Blue Dune Facilities,Demo entry 505,1062.24,GL-0420,Facilities
+2025-04-23,Fictional North Loop Travel,Demo entry 271,105.71,GL-0210,Travel
+2025-04-18,Fictional Blue Dune Facilities,Demo entry 682,389.46,GL-0420,Facilities
+2025-07-24,Fictional Blue Dune Facilities,Demo entry 215,1669.28,GL-0420,Facilities
+2025-04-04,Fictional Blue Dune Facilities,Demo entry 498,156.97,GL-0420,Facilities
+2025-01-25,Fictional Birch Office,Demo entry 713,115.17,GL-0100,Supplies
+2025-01-09,Fictional Copper Freight,Demo entry 43,161.36,GL-0550,Logistics
+2025-07-12,Fictional Blue Dune Facilities,Demo entry 281,317.91,GL-0420,Facilities
+2025-08-03,Fictional Copper Freight,Demo entry 662,227.11,GL-0550,Logistics
+2025-02-14,Fictional Birch Office,Demo entry 929,31.53,GL-0100,Supplies
+2025-06-29,Fictional Copper Freight,Demo entry 55,38.59,GL-0550,Logistics
+2025-07-17,Fictional Birch Office,Demo entry 96,36.19,GL-0100,Supplies
+2025-11-05,Fictional Birch Office,Demo entry 395,226.73,GL-0100,Supplies
+2025-02-07,Fictional Copper Freight,Demo entry 459,55.25,GL-0550,Logistics
+2025-05-12,Fictional Copper Freight,Demo entry 241,10.42,GL-0550,Logistics
+2025-10-29,Fictional Lantern IT,Demo entry 957,629.35,GL-0300,Technology
+2025-12-13,Fictional Blue Dune Facilities,Demo entry 933,711.95,GL-0420,Facilities
+2025-08-07,Fictional Copper Freight,Demo entry 156,138.50,GL-0550,Logistics
+2025-03-23,Fictional North Loop Travel,Demo entry 214,185.75,GL-0210,Travel
+2025-04-21,Fictional Birch Office,Demo entry 434,157.91,GL-0100,Supplies
+2025-03-14,Fictional Birch Office,Demo entry 303,342.60,GL-0100,Supplies
+2025-06-18,Fictional Birch Office,Demo entry 300,271.19,GL-0100,Supplies
+2025-08-04,Fictional Birch Office,Demo entry 869,31.50,GL-0100,Supplies
+2025-12-27,Fictional Birch Office,Demo entry 234,416.04,GL-0100,Supplies
+2025-04-05,Fictional North Loop Travel,Demo entry 274,91.39,GL-0210,Travel
+2025-10-11,Fictional Birch Office,Demo entry 104,309.08,GL-0100,Supplies
+2025-10-19,Fictional Lantern IT,Demo entry 554,23370.57,GL-0300,Technology
+2025-01-06,Fictional North Loop Travel,Demo entry 798,2253.97,GL-0210,Travel
+2025-06-28,Fictional Birch Office,Demo entry 25,48.72,GL-0100,Supplies
+2025-01-13,Fictional Lantern IT,Demo entry 969,256.81,GL-0300,Technology
+2025-04-05,Fictional Copper Freight,Demo entry 216,-90.08,GL-0550,Logistics
+2025-10-26,Fictional Copper Freight,Demo entry 865,377.45,GL-0550,Logistics
+2025-01-16,Fictional Lantern IT,Demo entry 628,1287.19,GL-0300,Technology
+2025-03-25,Fictional Lantern IT,Demo entry 259,-76.68,GL-0300,Technology
+2025-07-25,Fictional Birch Office,Demo entry 131,28.74,GL-0100,Supplies
+2025-02-11,Fictional Blue Dune Facilities,Demo entry 830,1968.60,GL-0420,Facilities
+2025-04-06,Fictional Copper Freight,Demo entry 155,163.55,GL-0550,Logistics
+2025-01-10,Fictional Blue Dune Facilities,Demo entry 294,563.60,GL-0420,Facilities
+2025-06-09,Fictional Lantern IT,Demo entry 810,85.54,GL-0300,Technology
+2025-11-05,Fictional Birch Office,Demo entry 541,276.03,GL-0100,Supplies
+2025-03-28,Fictional Blue Dune Facilities,Demo entry 424,1082.77,GL-0420,Facilities
+2025-12-23,Fictional Birch Office,Demo entry 405,53.02,GL-0100,Supplies
+2025-02-23,Fictional Copper Freight,Demo entry 843,42.56,GL-0550,Logistics
+2025-02-26,Fictional Copper Freight,Demo entry 217,206.11,GL-0550,Logistics
+2025-07-04,Fictional Copper Freight,Demo entry 839,131.08,GL-0550,Logistics
+2025-02-23,Fictional Copper Freight,Demo entry 52,1012.68,GL-0550,Logistics
+2025-04-28,Fictional Birch Office,Demo entry 324,35.08,GL-0100,Supplies
+2025-03-24,Fictional North Loop Travel,Demo entry 82,535.29,GL-0210,Travel
+2025-03-21,Fictional Blue Dune Facilities,Demo entry 808,959.34,GL-0420,Facilities
+2025-11-15,Fictional Birch Office,Demo entry 910,105.21,GL-0100,Supplies
+2025-02-05,Fictional Blue Dune Facilities,Demo entry 758,53.67,GL-0420,Facilities
+2025-09-26,Fictional Lantern IT,Demo entry 573,74.63,GL-0300,Technology
+2025-04-10,Fictional Lantern IT,Demo entry 84,539.99,GL-0300,Technology
+2025-09-21,Fictional Blue Dune Facilities,Demo entry 317,1173.93,GL-0420,Facilities
+2025-05-28,Fictional Birch Office,Demo entry 922,125.33,GL-0100,Supplies
+2025-05-01,Fictional Blue Dune Facilities,Demo entry 185,733.47,GL-0420,Facilities
+2025-05-25,Fictional Birch Office,Demo entry 838,89.18,GL-0100,Supplies
+2025-02-04,Fictional Birch Office,Demo entry 338,41.69,GL-0100,Supplies
+2025-02-22,Fictional Lantern IT,Demo entry 588,317.33,GL-0300,Technology
+2025-08-30,Fictional North Loop Travel,Demo entry 918,5245.55,GL-0210,Travel
+2025-04-05,Fictional Blue Dune Facilities,Demo entry 139,954.84,GL-0420,Facilities
+2025-02-17,Fictional Birch Office,Demo entry 460,343.65,GL-0100,Supplies
+2025-02-08,Fictional Copper Freight,Demo entry 788,78.88,GL-0550,Logistics
+2025-12-12,Fictional Copper Freight,Demo entry 490,350.75,GL-0550,Logistics
+2025-07-11,Fictional North Loop Travel,Demo entry 584,4948.93,GL-0210,Travel
+2025-10-10,Fictional Lantern IT,Demo entry 506,1079.26,GL-0300,Technology
+2025-10-16,Fictional Lantern IT,Demo entry 41,238.18,GL-0300,Technology
+2025-08-03,Fictional Lantern IT,Demo entry 574,399.77,GL-0300,Technology
+2025-11-10,Fictional Blue Dune Facilities,Demo entry 116,118.70,GL-0420,Facilities
+2025-01-12,Fictional Lantern IT,Demo entry 375,152.10,GL-0300,Technology
+2025-04-15,Fictional Birch Office,Demo entry 814,210.11,GL-0100,Supplies
+2025-07-18,Fictional Lantern IT,Demo entry 885,378.40,GL-0300,Technology
+2025-02-17,Fictional Birch Office,Demo entry 282,341.38,GL-0100,Supplies
+2025-04-23,Fictional Copper Freight,Demo entry 714,71.62,GL-0550,Logistics
+2025-10-18,Fictional Lantern IT,Demo entry 120,2335.04,GL-0300,Technology
+2025-08-16,Fictional Copper Freight,Demo entry 67,69.78,GL-0550,Logistics
+2025-08-14,Fictional Blue Dune Facilities,Demo entry 703,897.66,GL-0420,Facilities
+2025-08-17,Fictional Birch Office,Demo entry 864,61.94,GL-0100,Supplies
+2025-04-25,Fictional Birch Office,Demo entry 790,316.38,GL-0100,Supplies
+2025-01-12,Fictional Copper Freight,Demo entry 320,133.08,GL-0550,Logistics
+2025-09-22,Fictional Copper Freight,Demo entry 307,630.99,GL-0550,Logistics
+2025-07-11,Fictional Birch Office,Demo entry 432,324.34,GL-0100,Supplies
+2025-05-03,Fictional Lantern IT,Demo entry 926,822.64,GL-0300,Technology
+2025-03-16,Fictional North Loop Travel,Demo entry 711,274.96,GL-0210,Travel
+2025-07-30,Fictional Blue Dune Facilities,Demo entry 463,483.30,GL-0420,Facilities
+2025-10-21,Fictional Lantern IT,Demo entry 196,197.17,GL-0300,Technology
+2025-07-06,Fictional Blue Dune Facilities,Demo entry 708,28.75,GL-0420,Facilities
+2025-04-14,Fictional Lantern IT,Demo entry 770,568.34,GL-0300,Technology
+2025-03-26,Fictional Birch Office,Demo entry 672,653.17,GL-0100,Supplies
+2025-12-22,Fictional Lantern IT,Demo entry 593,62.14,GL-0300,Technology
+2025-12-25,Fictional North Loop Travel,Demo exceptional payment,44000.00,GL-0210,Travel
+2025-08-01,Fictional Lantern IT,Demo entry 740,619.73,GL-0300,Technology
+2025-07-08,Fictional Copper Freight,Demo entry 90,119.04,GL-0550,Logistics
+2025-07-01,Fictional Lantern IT,Demo entry 771,274.15,GL-0300,Technology
+2025-06-13,Fictional North Loop Travel,Demo entry 617,1148.66,GL-0210,Travel
+2025-05-31,Fictional Lantern IT,Demo entry 68,101.30,GL-0300,Technology
+2025-08-31,Fictional Lantern IT,Demo entry 402,111.74,GL-0300,Technology
+2025-01-29,Fictional North Loop Travel,Demo entry 323,145.69,GL-0210,Travel
+2025-05-07,Fictional North Loop Travel,Demo entry 495,838.81,GL-0210,Travel
+2025-09-14,Fictional Copper Freight,Demo entry 673,150.52,GL-0550,Logistics
+2025-03-24,Fictional Copper Freight,Demo entry 175,290.14,GL-0550,Logistics
+2025-04-12,Fictional North Loop Travel,Demo entry 419,3988.63,GL-0210,Travel
+2025-01-22,Fictional Birch Office,Demo entry 169,3618.53,GL-0100,Supplies
+2025-02-07,Fictional Birch Office,Demo entry 316,133.00,GL-0100,Supplies
+2025-08-29,Fictional Birch Office,Demo entry 236,485.29,GL-0100,Supplies
+2025-10-25,Fictional North Loop Travel,Demo entry 725,393.96,GL-0210,Travel
+2025-10-19,Fictional Copper Freight,Demo entry 189,129.66,GL-0550,Logistics
+2025-12-03,Fictional Birch Office,Demo entry 511,102.14,GL-0100,Supplies
+2025-02-01,Fictional Lantern IT,Demo entry 523,487.03,GL-0300,Technology
+2025-01-28,Fictional North Loop Travel,Demo entry 310,322.91,GL-0210,Travel
+2025-09-24,Fictional Copper Freight,Demo entry 915,37.99,GL-0550,Logistics
+2025-05-13,Fictional Lantern IT,Demo entry 190,143.31,GL-0300,Technology
+2025-06-19,Fictional Copper Freight,Demo entry 153,71.13,GL-0550,Logistics
+2025-03-02,Fictional Copper Freight,Demo entry 873,186.92,GL-0550,Logistics
+2025-11-10,Fictional North Loop Travel,Demo entry 315,261.10,GL-0210,Travel
+2025-03-16,Fictional Blue Dune Facilities,Demo entry 337,333.75,GL-0420,Facilities
+2025-05-23,Fictional Copper Freight,Demo entry 29,18.52,GL-0550,Logistics
+2025-07-20,Fictional Copper Freight,Demo entry 168,109.03,GL-0550,Logistics
+2025-06-14,Fictional Copper Freight,Demo entry 894,54.74,GL-0550,Logistics
+2025-05-17,Fictional Copper Freight,Demo entry 903,430.12,GL-0550,Logistics
+2025-11-08,Fictional Copper Freight,Demo entry 615,1385.79,GL-0550,Logistics
+2025-09-28,Fictional Copper Freight,Demo entry 823,700.16,GL-0550,Logistics
+2025-02-14,Fictional Lantern IT,Demo entry 290,166.14,GL-0300,Technology
+2025-03-25,Fictional Birch Office,Demo entry 625,14.86,GL-0100,Supplies
+2025-01-29,Fictional North Loop Travel,Demo entry 159,504.73,GL-0210,Travel
+2025-05-12,Fictional North Loop Travel,Demo entry 103,1169.55,GL-0210,Travel
+2025-12-21,Fictional North Loop Travel,Demo entry 178,948.01,GL-0210,Travel
+2025-11-20,Fictional Birch Office,Demo entry 162,46.17,GL-0100,Supplies
+2025-12-28,Fictional Lantern IT,Demo entry 373,259.86,GL-0300,Technology
+2025-07-04,Fictional Blue Dune Facilities,Demo entry 636,155.89,GL-0420,Facilities
+2025-02-08,Fictional Birch Office,Demo entry 296,145.18,GL-0100,Supplies
+2025-12-13,Fictional North Loop Travel,Demo entry 802,1178.30,GL-0210,Travel
+2025-09-07,Fictional Copper Freight,Demo entry 518,39.65,GL-0550,Logistics
+2025-12-07,Fictional North Loop Travel,Demo entry 238,725.72,GL-0210,Travel
+2025-10-02,Fictional Blue Dune Facilities,Demo entry 345,-1060.65,GL-0420,Facilities
+2025-08-02,Fictional North Loop Travel,Demo entry 350,4870.41,GL-0210,Travel
+2025-04-09,Fictional Blue Dune Facilities,Demo entry 81,320.09,GL-0420,Facilities
+2025-10-04,Fictional Blue Dune Facilities,Demo entry 438,799.76,GL-0420,Facilities
+2025-12-30,Fictional North Loop Travel,Demo entry 874,539.82,GL-0210,Travel
+2025-07-30,Fictional Lantern IT,Demo entry 631,377.77,GL-0300,Technology
+2025-06-06,Fictional Birch Office,Demo entry 186,34.37,GL-0100,Supplies
+2025-07-22,Fictional Copper Freight,Demo entry 768,226.24,GL-0550,Logistics
+2025-03-02,Fictional Birch Office,Demo entry 940,270.47,GL-0100,Supplies
+2025-06-19,Fictional Lantern IT,Demo entry 261,65.13,GL-0300,Technology
+2025-09-21,Fictional Blue Dune Facilities,Demo entry 949,858.08,GL-0420,Facilities
+2025-05-25,Fictional Copper Freight,Demo entry 358,44.44,GL-0550,Logistics
+2025-08-17,Fictional Birch Office,Demo entry 262,93.56,GL-0100,Supplies
+2025-04-24,Fictional Blue Dune Facilities,Demo entry 749,101.83,GL-0420,Facilities
+2025-08-28,Fictional Lantern IT,Demo entry 17,1388.86,GL-0300,Technology
+2025-02-08,Fictional Blue Dune Facilities,Demo entry 124,2105.52,GL-0420,Facilities
+2025-06-30,Fictional North Loop Travel,Demo entry 123,190.05,GL-0210,Travel
+2025-10-25,Fictional Copper Freight,Demo entry 292,857.45,GL-0550,Logistics
+2025-02-09,Fictional Birch Office,Demo entry 590,213.44,GL-0100,Supplies
+2025-12-08,Fictional North Loop Travel,Demo entry 666,133.72,GL-0210,Travel
+2025-08-07,Fictional Lantern IT,Demo entry 360,314.03,GL-0300,Technology
+2025-07-31,Fictional North Loop Travel,Demo entry 792,40.35,GL-0210,Travel
+2025-02-20,Fictional Birch Office,Demo entry 112,19.66,GL-0100,Supplies
+2025-10-22,Fictional Copper Freight,Demo entry 837,287.92,GL-0550,Logistics
+2025-11-07,Fictional North Loop Travel,Demo entry 754,1237.21,GL-0210,Travel
+2025-04-01,Fictional North Loop Travel,Demo entry 799,1824.40,GL-0210,Travel
+2025-06-29,Fictional Copper Freight,Demo entry 28,258.20,GL-0550,Logistics
+2025-03-07,Fictional Blue Dune Facilities,Demo entry 878,120.39,GL-0420,Facilities
+2025-02-09,Fictional North Loop Travel,Demo entry 664,298.49,GL-0210,Travel
+2025-11-25,Fictional Copper Freight,Demo entry 819,69.35,GL-0550,Logistics
+2025-02-20,Fictional Blue Dune Facilities,Demo entry 475,47.09,GL-0420,Facilities

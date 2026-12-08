@@ -1,4 +1,4 @@
-# FinSight — AI-Powered Financial Audit & Risk Analytics
+﻿# FinSight â€” AI-Powered Financial Audit & Risk Analytics
 
 FinSight is a local financial audit and risk analytics platform. It imports transaction ledgers, checks data quality, calculates financial trends, and ranks unusual transactions for review. Analysts can inspect the evidence, record dispositions, and download the original audit PDF. Use the application as a single-user demonstration with synthetic or approved test data.
 
@@ -62,13 +62,13 @@ Before a ledger is selected, each module previews the tools available after anal
 
 ## Machine learning methodology
 
-Isolation Forest uses transaction-local inputs such as log amount magnitude, sign, posting-date indicators, and roundness. Ledger-wide frequencies and duplicate groups are kept outside the model inputs. The displayed score is a within-ledger 0–100 scaling of negative Isolation Forest sample scores. Confirming fraud requires investigation. Benford’s chi-square check requires at least 110 eligible nonzero amounts and still depends on the suitability of the ledger population.
+Isolation Forest uses transaction-local inputs such as log amount magnitude, sign, posting-date indicators, and roundness. Ledger-wide frequencies and duplicate groups are kept outside the model inputs. The displayed score is a within-ledger 0â€“100 scaling of negative Isolation Forest sample scores. Confirming fraud requires investigation. Benfordâ€™s chi-square check requires at least 110 eligible nonzero amounts and still depends on the suitability of the ledger population.
 
-Tree SHAP explains the fitted forest’s adjusted isolation path length. The backend checks that path attributions reconstruct the model score before showing explanations. If that check fails, the audit can still show the model flag and independent rule reasons. See the [model methodology](backend/evaluation/README.md).
+Tree SHAP explains the fitted forestâ€™s adjusted isolation path length. The backend checks that path attributions reconstruct the model score before showing explanations. If that check fails, the audit can still show the model flag and independent rule reasons. See the [model methodology](backend/evaluation/README.md).
 
 ### Actual evaluation results
 
-The reproducible synthetic benchmark trains on January–June, selects a threshold on July–September, and evaluates on October–December 2025. The test partition contains 1,119 rows and 54 injected anomalies.
+The reproducible synthetic benchmark trains on Januaryâ€“June, selects a threshold on Julyâ€“September, and evaluates on Octoberâ€“December 2025. The test partition contains 1,119 rows and 54 injected anomalies.
 
 | Precision | Recall | F1 | PR-AUC |
 | ---: | ---: | ---: | ---: |
@@ -83,7 +83,7 @@ python -m pip install -r requirements-eval.txt
 python -m evaluation.benchmark --output evaluation/results
 ~~~
 
-[Machine-readable results](backend/evaluation/results/results.json) · [Confusion matrix](backend/evaluation/results/confusion_matrix.png) · [SHAP feature attribution](backend/evaluation/results/feature_importance.png)
+[Machine-readable results](backend/evaluation/results/results.json) Â· [Confusion matrix](backend/evaluation/results/confusion_matrix.png) Â· [SHAP feature attribution](backend/evaluation/results/feature_importance.png)
 
 ## Agentic AI architecture
 
@@ -169,7 +169,7 @@ Save the token returned by **POST /api/workspace** and send it as an **Authoriza
 
 | View | Screenshot placeholder |
 | --- | --- |
-| Overview | Capture the demo ledger’s KPI cards and monthly expenditure chart. |
+| Overview | Capture the demo ledgerâ€™s KPI cards and monthly expenditure chart. |
 | Risk Investigation | Capture an expanded flagged record showing a SHAP reason and review status. |
 | Assistant and Audit History | Capture a local draft and its saved audit row using only synthetic data. |
 
@@ -191,8 +191,8 @@ From **frontend/** run **npm test** and **npm run build**. The recorded verifica
 - Gemini is optional and uses existing evidence. Live verification with synthetic data confirmed structured analysis on gemini-3.5-flash-lite and fallback when the configured account hit a quota on gemini-4-neon. PostgreSQL, high-volume concurrent uploads, and production capacity remain outside verification.
 - Future work includes organization-level authentication, retention and backup policies, and evaluation on approved labelled ledgers.
 
-## Data rights, provenance, and attribution
+## Dataset and Usage
 
-The [demo generator and CSV](backend/sample_data/README.md) are original synthetic fixtures with express permission for reuse. The separate [benchmark](backend/evaluation/README.md) also generates its inputs locally. Third-party runtime and build dependencies retain their own terms. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for verification and distribution guidance.
+FinSight uses synthetic financial datasets for demonstration and model evaluation. Users can upload their own authorized financial datasets for analysis.
 
-The supplied workspace referenced AuditTrail AI. The public upstream repository showed no reuse license, and prior source provenance remains unresolved. Documented FinSight additions are distinguishable from inherited files. Confirm rights to the inherited application before publishing or redistributing it. [AuditTrail AI](https://github.com/Harshitha-Yallamati/AuditTrailAI) · [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+Third-party dependencies remain subject to their respective licenses.

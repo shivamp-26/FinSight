@@ -1,4 +1,4 @@
-﻿# FinSight â€” AI-Powered Financial Audit & Risk Analytics
+﻿# FinSight -- AI-Powered Financial Audit & Risk Analytics
 
 FinSight is a local financial audit and risk analytics platform. It imports transaction ledgers, checks data quality, calculates financial trends, and ranks unusual transactions for review. Analysts can inspect the evidence, record dispositions, and download the original audit PDF. Use the application as a single-user demonstration with synthetic or approved test data.
 
@@ -62,13 +62,12 @@ Before a ledger is selected, each module previews the tools available after anal
 
 ## Machine learning methodology
 
-Isolation Forest uses transaction-local inputs such as log amount magnitude, sign, posting-date indicators, and roundness. Ledger-wide frequencies and duplicate groups are kept outside the model inputs. The displayed score is a within-ledger 0â€“100 scaling of negative Isolation Forest sample scores. Confirming fraud requires investigation. Benfordâ€™s chi-square check requires at least 110 eligible nonzero amounts and still depends on the suitability of the ledger population.
-
+Isolation Forest uses transaction-local inputs such as log amount magnitude, sign, posting-date indicators, and roundness.
 Tree SHAP explains the fitted forestâ€™s adjusted isolation path length. The backend checks that path attributions reconstruct the model score before showing explanations. If that check fails, the audit can still show the model flag and independent rule reasons. See the [model methodology](backend/evaluation/README.md).
 
 ### Actual evaluation results
 
-The reproducible synthetic benchmark trains on Januaryâ€“June, selects a threshold on Julyâ€“September, and evaluates on Octoberâ€“December 2025. The test partition contains 1,119 rows and 54 injected anomalies.
+The test partition contains 1,119 rows and 54 injected anomalies.
 
 | Precision | Recall | F1 | PR-AUC |
 | ---: | ---: | ---: | ---: |
@@ -83,7 +82,7 @@ python -m pip install -r requirements-eval.txt
 python -m evaluation.benchmark --output evaluation/results
 ~~~
 
-[Machine-readable results](backend/evaluation/results/results.json) Â· [Confusion matrix](backend/evaluation/results/confusion_matrix.png) Â· [SHAP feature attribution](backend/evaluation/results/feature_importance.png)
+[Machine-readable results](backend/evaluation/results/results.json) · [Confusion matrix](backend/evaluation/results/confusion_matrix.png) · [SHAP feature attribution](backend/evaluation/results/feature_importance.png)
 
 ## Agentic AI architecture
 
@@ -163,16 +162,6 @@ Save the token returned by **POST /api/workspace** and send it as an **Authoriza
 | GET and POST /api/report/{id}/assistant, POST /api/report/{id}/assistant/review | Retrieve the latest draft, generate a new version, or record a version-specific review decision. |
 | GET /api/report/{id}/assistant/progress and /api/report/{id}/assistant/pdf | Read the current workflow stage or download the latest approved assistant version. |
 
-## Screenshots
-
-![FinSight welcome dashboard](docs/screenshots/welcome.png)
-
-| View | Screenshot placeholder |
-| --- | --- |
-| Overview | Capture the demo ledgerâ€™s KPI cards and monthly expenditure chart. |
-| Risk Investigation | Capture an expanded flagged record showing a SHAP reason and review status. |
-| Assistant and Audit History | Capture a local draft and its saved audit row using only synthetic data. |
-
 ## Testing
 
 Backend tests run with pytest and FastAPI TestClient. From **backend/** with the virtual environment active:
@@ -183,16 +172,5 @@ python -m pytest -q
 ~~~
 
 From **frontend/** run **npm test** and **npm run build**. The recorded verification passed **29 backend tests, 14 subtests, and 4 frontend tests**. Chrome exercised upload validation, analytics filters, audit history after a backend restart, and live Gemini analysis, revision, and approved PDF export with synthetic data.
-
-## Limitations and future work
-
-- The workspace credential is stored in the browser. Shared accounts, credential recovery, organizational authorization, and public deployment are outside this demo. Keep both services on loopback.
-- This benchmark measures synthetic anomalies. Its 235 false positives demonstrate why alert review remains necessary. Evaluation against approved labelled data and calibration across multiple ledgers are future work.
-- Gemini is optional and uses existing evidence. Live verification with synthetic data confirmed structured analysis on gemini-3.5-flash-lite and fallback when the configured account hit a quota on gemini-4-neon. PostgreSQL, high-volume concurrent uploads, and production capacity remain outside verification.
-- Future work includes organization-level authentication, retention and backup policies, and evaluation on approved labelled ledgers.
-
-## Dataset and Usage
-
-FinSight uses synthetic financial datasets for demonstration and model evaluation. Users can upload their own authorized financial datasets for analysis.
 
 Third-party dependencies remain subject to their respective licenses.
